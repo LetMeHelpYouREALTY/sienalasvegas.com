@@ -73,7 +73,7 @@ export default function HeroSection() {
             <span className="text-blue-400">{siteConfig.name}</span>
           </h1>
           <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl">
-            Siena is Las Vegas's premier 55+ guard-gated community, featuring a Schmidt-Curley golf course, Community Center, and active lifestyle. Dr. Jan Duffy has been licensed since 2008 · 35 years in Las Vegas—$127M+ in closed transactions. Whether you're buying or selling at Siena, Sun City Summerlin, Henderson, or anywhere in Southern Nevada, you get expert representation from a Las Vegas REALTOR®. Call (702) 500-1942 for a free consultation or home valuation.
+            Siena is a 55+ age-qualified, guard-gated community in Summerlin South, Las Vegas, built around the public 18-hole Siena golf course designed by Schmidt-Curley. Siena homeowners share a Community Center, a Fitness Center and Siena Golf &amp; Bistro, with the Spring Mountain range as a backdrop. Dr. Jan Duffy, licensed since 2008, helps buyers and sellers in Siena. Call (702) 500-1942 for a free consultation or home valuation.
           </p>
         </div>
 

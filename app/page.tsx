@@ -276,41 +276,35 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Neighborhoods Section */}
+        {/* About Siena Section */}
         <section className="py-16 md:py-20 bg-white">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-                Las Vegas Neighborhoods We Serve
+                About Siena
               </h2>
               <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-                Dr. Jan Duffy covers all of Southern Nevada
+                A 55+ golf community in Summerlin South, Las Vegas
               </p>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 max-w-6xl mx-auto">
-              {[
-                { name: "Summerlin", price: "$625K", slug: "summerlin" },
-                { name: "Henderson", price: "$485K", slug: "henderson" },
-                { name: "Green Valley", price: "$520K", slug: "green-valley" },
-                { name: "The Ridges", price: "$2.5M", slug: "the-ridges" },
-                { name: "Southern Highlands", price: "$750K", slug: "southern-highlands" },
-                { name: "North Las Vegas", price: "$385K", slug: "north-las-vegas" },
-                { name: "Skye Canyon", price: "$550K", slug: "skye-canyon" },
-                { name: "Centennial Hills", price: "$495K", slug: "centennial-hills" },
-                { name: "Inspirada", price: "$525K", slug: "inspirada" },
-                { name: "Mountains Edge", price: "$475K", slug: "mountains-edge" },
-              ].map((area) => (
+            <div className="max-w-3xl mx-auto text-center text-slate-700 space-y-4 text-lg">
+              <p>
+                The vision for Siena began in 1998. Today Siena has 2,001 single-family homes and
+                villas on 667 acres, built around the public 18-hole Siena golf course designed by
+                Schmidt-Curley. Siena is age-qualified (55+) and guard-gated. Homeowners share a
+                Community Center, a Fitness Center and Siena Golf &amp; Bistro, with the Spring
+                Mountain range as a backdrop.
+              </p>
+              <p>
+                Dr. Jan Duffy helps buyers compare Siena homes and villas, and helps current owners
+                price and sell.{" "}
                 <Link
-                  key={area.slug}
-                  href={`/neighborhoods/${area.slug}`}
-                  className="bg-slate-50 hover:bg-blue-50 rounded-lg p-4 text-center transition-colors group"
+                  href="/55-plus-communities/siena"
+                  className="text-blue-600 hover:text-blue-700 font-semibold"
                 >
-                  <h3 className="font-semibold text-slate-900 group-hover:text-blue-600">
-                    {area.name}
-                  </h3>
-                  <p className="text-sm text-slate-500">From {area.price}</p>
+                  Read the Siena community guide →
                 </Link>
-              ))}
+              </p>
             </div>
             <div className="text-center mt-8">
               <Link
