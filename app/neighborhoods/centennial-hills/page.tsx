@@ -147,7 +147,7 @@ export default function CentennialHillsPage() {
                 Centennial Hills buyers and sellers since the community's earliest phases. Dr. Jan Duffy knows
                 which streets offer the best mountain views, which schools are assigned to each address,
                 and which HOAs maintain their communities to the highest standards. This deep local
-                knowledge, combined with the Dr. Jan Duffy\'s commitment to client service, ensures Centennial
+                knowledge, combined with Dr. Jan Duffy&apos;s commitment to client service, ensures Centennial
                 Hills buyers and sellers receive exceptional representation.
               </p>
 

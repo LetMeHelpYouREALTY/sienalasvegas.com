@@ -298,7 +298,7 @@ export default function MountainsEdgePage() {
                 getting honest guidance about where the community offers the best value. Dr. Jan Duffy
                 helps buyers identify neighborhoods with the strongest appreciation potential, homes
                 with the best views, and properties that represent genuine value rather than
-                superficial appeal. That expertise—combined with the Dr. Jan Duffy\'s commitment to client
+                superficial appeal. That expertise—combined with Dr. Jan Duffy&apos;s commitment to client
                 service—ensures Mountains Edge buyers make informed decisions.
               </p>
             </div>
