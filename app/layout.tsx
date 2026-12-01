@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { GeistSans } from "geist/font/sans";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { cn } from "lib/utils";
 import SchemaScript from "@/components/SchemaScript";
 import PathBreadcrumbSchema from "@/components/PathBreadcrumbSchema";
@@ -142,6 +143,7 @@ export default function RootLayout({
         <AIChatWidget />
         <CalendlyBadge />
         <Analytics />
+        <SpeedInsights />
       
         {/* Follow Up Boss pixel (Widget Tracker) */}
         <Script id="fub-widget-tracker" strategy="afterInteractive">{`
