@@ -7,7 +7,6 @@ import {
   Building2,
   Shield,
   DollarSign,
-  Clock,
   CheckCircle,
   AlertTriangle,
   Home as HomeIcon,
@@ -66,10 +65,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "What builder incentives are currently available?",
+      name: "What builder incentives should I ask about?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, builders are offering 4-6% toward closing costs, rate buydowns (some as low as 4.99%), free upgrades ($15K-$50K value), and appliance packages. Incentives change monthly. Dr. Jan tracks current offers across all builders.",
+        text: "Common builder incentives include closing cost credits, rate buydowns through the builder's preferred lender, design center credits, and appliance packages. Offers change monthly and vary by community, so get current terms in writing and compare the APR with an outside lender. Dr. Jan tracks current offers across builders.",
       },
     },
     {
@@ -101,8 +100,6 @@ const builders = [
       "Henderson (Inspirada, Lake Las Vegas)",
       "The Ridges",
     ],
-    currentIncentives: "Up to $50K in design studio credits on select inventory",
-    incentiveDeadline: "February 28, 2026",
     highlights: [
       "Luxury finishes standard",
       "Highly customizable floor plans",
@@ -119,8 +116,6 @@ const builders = [
       "North Las Vegas (Valley Vista)",
       "Southwest (Skye Hills)",
     ],
-    currentIncentives: "4.99% rate buydown + $25K toward closing with Lennar Mortgage",
-    incentiveDeadline: "January 31, 2026",
     highlights: [
       "Everything's Included® packages",
       "Smart home technology standard",
@@ -136,8 +131,6 @@ const builders = [
       "Southwest Las Vegas",
       "Henderson",
     ],
-    currentIncentives: "Up to 6% closing cost credit + free premium lot on select homes",
-    incentiveDeadline: "February 15, 2026",
     highlights: [
       "Built to Order™ customization",
       "Energy-efficient construction",
@@ -153,8 +146,6 @@ const builders = [
       "Henderson (Cadence, Lake Las Vegas)",
       "Mountains Edge",
     ],
-    currentIncentives: "$30K flex credit on quick move-in homes",
-    incentiveDeadline: "Rolling (inventory dependent)",
     highlights: [
       "Award-winning designs",
       "Strong energy efficiency",
@@ -170,8 +161,6 @@ const builders = [
       "North Las Vegas",
       "Southwest Las Vegas",
     ],
-    currentIncentives: "Up to $20K design center credit + rate buydown",
-    incentiveDeadline: "January 31, 2026",
     highlights: [
       "Life Tested® floor plans",
       "Consumer-focused designs",
@@ -187,8 +176,6 @@ const builders = [
       "Henderson",
       "Southwest Las Vegas",
     ],
-    currentIncentives: "Up to $15K HomeGallery credit + 5.25% rate with preferred lender",
-    incentiveDeadline: "February 28, 2026",
     highlights: [
       "PersonalizedSM options",
       "Wide community selection",
@@ -203,8 +190,6 @@ const builders = [
       "Trilogy at Summerlin (55+)",
       "Trilogy at Inspirada (55+)",
     ],
-    currentIncentives: "Resort membership included + up to $40K in upgrades",
-    incentiveDeadline: "Ongoing",
     highlights: [
       "Award-winning 55+ communities",
       "Resort-style amenities",
@@ -220,8 +205,6 @@ const builders = [
       "Southwest Las Vegas",
       "Pahrump",
     ],
-    currentIncentives: "Up to 5% closing costs + appliance package",
-    incentiveDeadline: "January 31, 2026",
     highlights: [
       "Most affordable new construction",
       "First-time buyer programs",
@@ -341,7 +324,7 @@ export default function NewConstructionPage() {
             <div className="text-center">
               <p className="text-xl font-semibold text-blue-100">
                 "Why would you negotiate against professionals without professional help—
-                especially when that help is free?"
+                especially when the builder typically pays your agent&apos;s fee?"
               </p>
             </div>
           </section>
@@ -352,32 +335,32 @@ export default function NewConstructionPage() {
               <div className="flex items-center justify-between flex-wrap gap-4 mb-6">
                 <h2 className="text-2xl font-bold text-slate-900 flex items-center">
                   <Calendar className="h-7 w-7 text-green-600 mr-3" />
-                  January 2026 Builder Incentives
+                  Builder Incentives to Ask About
                 </h2>
                 <span className="bg-green-600 text-white px-4 py-1 rounded-full text-sm font-semibold">
-                  Limited Time Offers
+                  Varies by Builder
                 </span>
               </div>
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-xl p-5 border border-green-100">
-                  <div className="text-3xl font-bold text-green-600 mb-1">4.99%</div>
+                  <div className="text-3xl font-bold text-green-600 mb-1">Rate</div>
                   <div className="text-slate-700 font-medium">Rate Buydowns</div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Multiple builders offering sub-5% rates with preferred lenders
+                    Builders and their preferred lenders may pay to lower your rate. Compare the APR with an outside lender.
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
-                  <div className="text-3xl font-bold text-green-600 mb-1">$50K+</div>
-                  <div className="text-slate-700 font-medium">Upgrade Credits</div>
+                  <div className="text-3xl font-bold text-green-600 mb-1">Upgrades</div>
+                  <div className="text-slate-700 font-medium">Design Center Credits</div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Design center and premium options at no additional cost
+                    Credits toward finishes and options. Amounts vary by builder and community.
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
-                  <div className="text-3xl font-bold text-green-600 mb-1">6%</div>
+                  <div className="text-3xl font-bold text-green-600 mb-1">Closing</div>
                   <div className="text-slate-700 font-medium">Closing Cost Credits</div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Significant credits to offset buyer closing costs
+                    Credits toward closing costs, often tied to the builder&apos;s preferred lender.
                   </div>
                 </div>
               </div>
@@ -425,14 +408,10 @@ export default function NewConstructionPage() {
 
                     <div className="bg-green-50 rounded-lg p-4 mb-4">
                       <div className="text-xs text-green-700 uppercase tracking-wide mb-1">
-                        Current Incentive
+                        Current Incentives
                       </div>
                       <div className="text-slate-900 font-medium text-sm">
-                        {builder.currentIncentives}
-                      </div>
-                      <div className="text-xs text-slate-500 mt-1 flex items-center">
-                        <Clock className="h-3 w-3 mr-1" />
-                        Deadline: {builder.incentiveDeadline}
+                        Offers change monthly. Ask Dr. Jan for {builder.name}&apos;s current terms in writing.
                       </div>
                     </div>
 
@@ -600,12 +579,13 @@ export default function NewConstructionPage() {
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2 flex items-center">
                   <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  What builder incentives are currently available?
+                  What builder incentives should I ask about?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, builders are offering 4-6% toward closing costs, rate buydowns
-                  (some as low as 4.99%), free upgrades ($15K-$50K value), and appliance packages.
-                  Incentives change monthly. Dr. Jan tracks current offers across all builders.
+                  Common builder incentives include closing cost credits, rate buydowns through the
+                  builder&apos;s preferred lender, design center credits, and appliance packages.
+                  Offers change monthly and vary by community, so get current terms in writing and
+                  compare the APR with an outside lender. Dr. Jan tracks current offers across builders.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -670,7 +650,7 @@ export default function NewConstructionPage() {
             <p className="text-xl text-blue-100 mb-8">
               Call <strong>(702) 500-1942</strong> to register Dr. Jan Duffy as your buyer's agent 
               <strong> before</strong> visiting any model home—or the builder may decline to pay
-              your agent. Current incentive information available.
+              your agent. Ask for this month&apos;s builder incentives.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -693,7 +673,7 @@ export default function NewConstructionPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026 | Incentives subject to change
+          Last Updated: December 2026 | Incentives subject to change
         </div>
       </main>
       <Footer />
