@@ -99,16 +99,16 @@ export const valuePropositions = {
   trust:
     "Berkshire Hathaway HomeServices is the only real estate brand backed by Warren Buffett's Berkshire Hathaway Inc. This means unmatched financial stability, ethical standards, and a global referral network of 50,000+ agents.",
   expertise:
-    "Serving Las Vegas since 2008 with $127M+ in Dr. Duffy Group career sales, Dr. Jan Duffy combines deep local market knowledge with the resources of a global brand.",
+    "Serving Las Vegas since 2008, Dr. Jan Duffy combines deep local market knowledge—especially Siena and other 55+ communities—with the resources of Berkshire Hathaway HomeServices Nevada Properties.",
 };
 
-// Siena Community (from sienalv.org) — premier 55+ community
+// Siena Community (from sienalv.org) — 55+ age-qualified golf community
 export const sienaCommunity = {
   name: "Siena",
   tagline:
-    "A premier 55+ community where the Spring Mountain range provides the backdrop and stately palms line a pathway to our door. As a desert oasis offering a lifestyle for active adults in Las Vegas, Siena is a place to proudly call home.",
+    "A 55+ age-qualified community where the Spring Mountain range provides the backdrop and palms line pathways through Summerlin South. Siena is built around a public 18-hole golf course with shared amenities for homeowners.",
   description:
-    "In 1998, the vision for Siena was born. Siena surrounds a public, 18-hole championship golf course and is one of the most beautiful, active, and friendly age-privileged communities in the country. Residents enjoy an abundance of amenities and activities. Our residents consider Siena a paradise.",
+    "In 1998, the vision for Siena was born. Today Siena has 2,001 single-family homes and villas on 667 acres in Summerlin South, Las Vegas, surrounding a public 18-hole Schmidt-Curley golf course. Siena is age-qualified (55+) and guard-gated. Homeowners share a Community Center, Fitness Center, Siena Golf & Bistro, and other amenities.",
   address: {
     street: "10525 Siena Monte Avenue",
     city: "Las Vegas",

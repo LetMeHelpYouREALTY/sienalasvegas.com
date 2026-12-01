@@ -271,13 +271,14 @@ const communities = [
     homes: "Age-privileged community",
     amenities: ["Siena Golf Course", "Community Center", "Fitness", "Salon & Spa", "Clubs & events"],
     highlights: [
-      "Premier 55+ guard-gated community",
-      "Schmidt-Curley 18-hole championship golf",
+      "55+ age-qualified, guard-gated community",
+      "Schmidt-Curley 18-hole public golf course",
       sienaCommunity.streetDisplay,
       "Spring Mountain backdrop",
     ],
     description:
-      sienaCommunity.tagline.split(". ")[0] + ". Championship golf, Community Center, guard-gated security.",
+      sienaCommunity.tagline.split(". ")[0] +
+      ". Public golf course, Community Center, and shared amenities.",
     color: "emerald",
   },
 ];

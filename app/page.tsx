@@ -12,6 +12,7 @@ import { Home as HomeIcon, TrendingUp, Shield, Users, Phone } from "lucide-react
 import { siteConfig } from "@/lib/site-config";
 import { buildPageMetadata } from "@/lib/metadata";
 import { generateImageGallerySchema } from "@/lib/schema";
+import { getHomepageFaqSchema } from "@/lib/homepage-faqs";
 
 export const metadata: Metadata = buildPageMetadata({
   title: `${siteConfig.name} Real Estate | 55+ Community | Dr. Jan Duffy, REALTOR®`,
@@ -100,53 +101,8 @@ const heroImageGallerySchema = generateImageGallerySchema({
   ],
 });
 
-// FAQ Schema for SEO
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Why choose an experienced REALTOR® for Siena real estate?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Dr. Jan Duffy has been licensed since 2008, with 35 years in Las Vegas, and brings ethical standards and a global referral network. When you're buying or selling at Siena, that trust matters.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What areas does Dr. Jan Duffy serve?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Dr. Jan specializes in Siena and Las Vegas 55+ communities, with deep expertise at Siena (10525 Siena Monte Avenue), Sun City Summerlin, Del Webb Lake Las Vegas, Heritage at Stonebridge, and other active-adult communities in the Las Vegas area.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How do I contact Dr. Jan Duffy for Siena real estate?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Call (702) 500-1942 or email homes@sienalasvegas.com. Office at 10525 Siena Monte Avenue, Las Vegas, NV 89135.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Does Berkshire Hathaway HomeServices help with new construction homes?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes! REALTORS® provide free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities—the builder pays the commission, not you.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What is the Siena and Las Vegas 55+ market like in 2026?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "As of January 2026, the Las Vegas median home price is $450,000 (+4.2% YoY). Siena and other 55+ communities remain in strong demand. Contact Dr. Jan for current Siena listings and market insight.",
-      },
-    },
-  ],
-};
+// FAQPage JSON-LD — must match visible FAQSection text (lib/homepage-faqs.ts)
+const faqSchema = getHomepageFaqSchema();
 
 export default function Home() {
   return (
@@ -207,7 +163,7 @@ export default function Home() {
                 </div>
                 <h3 className="font-bold text-lg mb-2">Market Expertise</h3>
                 <p className="text-slate-600 text-sm">
-                  Licensed since 2008 · 35 years in Las Vegas, $127M+ in closed transactions
+                  Licensed since 2008 · 35 years in Las Vegas, focused on Siena and 55+ communities
                 </p>
               </div>
               <div className="text-center p-6">
@@ -216,7 +172,7 @@ export default function Home() {
                 </div>
                 <h3 className="font-bold text-lg mb-2">Full Service</h3>
                 <p className="text-slate-600 text-sm">
-                  Buying, selling, luxury, investment, relocation—we do it all
+                  Buying, selling, investment, and relocation help for Siena and Southern Nevada
                 </p>
               </div>
             </div>

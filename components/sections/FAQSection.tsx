@@ -2,45 +2,12 @@
 
 import { useState } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
+import { homepageFaqs, type HomepageFaq } from "@/lib/homepage-faqs";
 
-export interface FAQ {
-  question: string;
-  answer: string;
-}
+export type FAQ = HomepageFaq;
 
-// Default FAQs for the section
-export const defaultFaqs: FAQ[] = [
-  {
-    question: "What areas do you serve?",
-    answer:
-      "We specialize in Siena and Las Vegas 55+ communities—including Siena (10525 Siena Monte Avenue), Sun City Summerlin, Del Webb Lake Las Vegas, Heritage at Stonebridge, and other active-adult neighborhoods. Dr. Jan also serves Summerlin, Henderson, and the greater Las Vegas area.",
-  },
-  {
-    question: "How long does the home buying process take?",
-    answer:
-      "Typically, the home buying process takes 30-45 days from offer acceptance to closing. However, this can vary based on financing, inspections, and other factors. We'll guide you through each step to ensure a smooth transaction.",
-  },
-  {
-    question: "Do you help with home valuations?",
-    answer:
-      "Yes! We provide free, no-obligation home valuations using current market data and comparable sales. This helps you understand your home's value whether you're considering selling or just curious about your investment.",
-  },
-  {
-    question: "What makes you different from other real estate agents?",
-    answer:
-      "Licensed since 2008 with 35 years in Las Vegas and 500+ Dr. Duffy Group sales, we combine hyper-local Siena and 55+ community expertise with personalized service. We have the resources to serve you better.",
-  },
-  {
-    question: "Can you help with investment properties?",
-    answer:
-      "Absolutely! We specialize in investment real estate including rental properties, fix-and-flip opportunities, and commercial properties. We'll help you identify profitable opportunities and navigate the investment process.",
-  },
-  {
-    question: "What are your fees?",
-    answer:
-      "For buyers, our services are typically free as commissions are paid by the seller. For sellers, we offer competitive commission structures. Contact us for a personalized consultation to discuss your specific situation.",
-  },
-];
+/** Homepage defaults — kept in sync with FAQPage JSON-LD via lib/homepage-faqs.ts */
+export const defaultFaqs: FAQ[] = homepageFaqs;
 
 interface FAQSectionProps {
   /** Custom FAQs to display (defaults to defaultFaqs) */

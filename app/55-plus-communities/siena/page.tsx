@@ -23,7 +23,7 @@ import { generateWebPageSchema, combineSchemas } from "@/lib/schema";
 export const metadata: Metadata = buildPageMetadata({
   title: "Siena 55+ Community Las Vegas | Golf, Guard-Gated | Dr. Jan Duffy",
   description:
-    "Siena — premier 55+ community in Las Vegas. Schmidt-Curley golf course, Community Center, guard-gated security, clubs & events. 10525 Siena Monte Avenue. Dr. Jan Duffy, REALTOR®. Call (702) 500-1942.",
+    "Siena — 55+ age-qualified, guard-gated community in Summerlin South, Las Vegas. Schmidt-Curley golf course, Community Center, clubs & events. 10525 Siena Monte Avenue. Dr. Jan Duffy, REALTOR®. Call (702) 500-1942.",
   path: "/55-plus-communities/siena",
   keywords: [
     "Siena Las Vegas",
@@ -41,7 +41,7 @@ const communitySchema = {
   "@type": "Place",
   name: "Siena Community Association",
   description:
-    "Premier 55+ guard-gated community in Las Vegas with championship golf, Community Center, and Spring Mountain backdrop.",
+    "55+ age-qualified, guard-gated community in Summerlin South, Las Vegas, with a public 18-hole Schmidt-Curley golf course, Community Center, and Spring Mountain backdrop.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "10525 Siena Monte Avenue",
@@ -58,9 +58,9 @@ const sienaPageSchema = combineSchemas(
   generateWebPageSchema({
     name: "Siena 55+ Community Las Vegas | Golf, Guard-Gated | Dr. Jan Duffy",
     description:
-      "Siena — premier 55+ community in Las Vegas. Schmidt-Curley golf course, Community Center, guard-gated security, clubs & events. 10525 Siena Monte Avenue.",
+      "Siena — 55+ age-qualified, guard-gated community in Summerlin South, Las Vegas. Schmidt-Curley golf course, Community Center, clubs & events. 10525 Siena Monte Avenue.",
     url: "/55-plus-communities/siena",
-    dateModified: "2026-01",
+    dateModified: "2026-12",
   }),
   communitySchema
 );
@@ -91,13 +91,18 @@ export default function SienaPage() {
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-flex items-center bg-siena-teal text-white px-4 py-2 rounded-full text-sm font-siena-heading uppercase tracking-wide mb-6">
               <Palmtree className="h-4 w-4 mr-2" />
-              Premier 55+ Community — Spring Mountain Backdrop
+              55+ Golf Community — Spring Mountain Backdrop
             </div>
             <h1 className="font-siena-heading uppercase tracking-wide text-4xl md:text-5xl lg:text-6xl font-bold text-siena-teal mb-6">
               Siena
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Siena is a premier 55+ guard-gated community in Summerlin South, Las Vegas, with 2,001 single-family homes and villas on 667 acres. It features a Schmidt-Curley championship golf course, a 16,000 sq ft Community Center with fitness and salon, and over 80 resident-run clubs. The community is served by Dr. Jan Duffy (10525 Siena Monte Avenue). For Siena homes for sale or a free valuation, call (702) 500-1942.
+              Siena is a 55+ age-qualified, guard-gated community in Summerlin South, Las Vegas, with
+              2,001 single-family homes and villas on 667 acres. It is built around the public
+              18-hole Siena golf course designed by Schmidt-Curley, with a Community Center, Fitness
+              Center, Siena Golf &amp; Bistro, and resident clubs. Dr. Jan Duffy helps buyers and
+              sellers in Siena (10525 Siena Monte Avenue). For Siena homes for sale or a free
+              valuation, call (702) 500-1942.
             </p>
             <div className="mt-8 p-6 bg-siena-cream border border-siena-brown/30 rounded-xl max-w-2xl mx-auto text-left">
               <h2 className="font-siena-heading uppercase tracking-wide text-lg font-bold text-siena-teal mb-3">At a glance</h2>
@@ -207,7 +212,7 @@ export default function SienaPage() {
                 Surrounded by beautiful lakes, the Schmidt-Curley designed 18-hole championship Siena Golf Course features an ideal blend of doglegs and straightaway holes, a mix of slender and ample fairways, and a balance between benign and rugged green complexes. The Bistro, located in the Siena Golf Club, offers breathtaking views and a dining experience to please not only the palate, but also the heart and soul.
               </p>
               <p>
-                <strong className="text-siena-brown">Dr. Jan Duffy</strong>, licensed since 2008 · 35 years in Las Vegas, helps buyers and sellers in Siena. For real estate in this premier 55+ community, call (702) 500-1942 or visit sienalasvegas.com.
+                <strong className="text-siena-brown">Dr. Jan Duffy</strong>, licensed since 2008 · 35 years in Las Vegas, helps buyers and sellers in Siena. For real estate in this 55+ golf community, call (702) 500-1942 or visit sienalasvegas.com.
               </p>
             </div>
           </section>

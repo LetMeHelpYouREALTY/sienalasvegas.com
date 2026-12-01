@@ -86,19 +86,19 @@ export default function HeroSection() {
           />
         </div>
 
-        {/* Trust Indicators */}
+        {/* Trust Indicators — only verifiable claims (no unsourced sales counts or star ratings) */}
         <div className="mt-8 flex flex-wrap justify-center gap-6 text-white/90 text-sm">
           <div className="flex items-center gap-2">
-            <span className="font-semibold">500+</span>
-            <span>Properties Sold</span>
+            <span className="font-semibold">Siena</span>
+            <span>55+ Community Focus</span>
           </div>
           <div className="flex items-center gap-2">
             <span className="font-semibold">Since 2008</span>
             <span>Licensed</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="font-semibold">5.0★</span>
-            <span>Realtor.com (50 reviews)</span>
+            <span className="font-semibold">BHHS</span>
+            <span>Nevada Properties</span>
           </div>
         </div>
       </div>
