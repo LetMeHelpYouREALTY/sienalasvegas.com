@@ -24,7 +24,7 @@ import {
 export const metadata: Metadata = buildPageMetadata({
   title: "Sun City Anthem Homes for Sale | Dr. Jan Duffy, REALTOR®",
   description:
-    "Henderson's premier 55+ community. Sun City Anthem homes from $350K-$1.2M. 2 championship golf courses, stunning mountain views. Dr. Jan Duffy. Call (702) 500-1942.",
+    "Sun City Anthem: 7,144 single-story Del Webb homes in Henderson's 55+ community, next to Revere Golf Club. Age rules, HOA dues, and resale help from Dr. Jan Duffy. Call (702) 500-1942.",
   path: "/55-plus-communities/sun-city-anthem",
   keywords: [
     "Sun City Anthem homes for sale",
@@ -37,7 +37,6 @@ export const metadata: Metadata = buildPageMetadata({
 
 // Community amenities for schema
 const communityAmenities = [
-  { name: "Championship Golf Courses", description: "Anthem Country Club and Revere Golf Club" },
   { name: "Anthem Center Clubhouse", description: "64,000 sq ft facility with pools, fitness, and dining" },
   { name: "Indoor Swimming Pool", description: "Year-round heated indoor pool" },
   { name: "Outdoor Swimming Pool", description: "Resort-style outdoor pool" },
@@ -46,7 +45,7 @@ const communityAmenities = [
   { name: "Pickleball Courts", description: "Dedicated pickleball facilities" },
   { name: "Walking Trails", description: "Miles of walking and hiking trails" },
   { name: "Restaurant", description: "On-site dining at the clubhouse" },
-  { name: "Social Clubs", description: "80+ clubs and activity groups" },
+  { name: "Social Clubs", description: "60+ chartered clubs" },
 ];
 
 // FAQ data for schema
@@ -54,22 +53,22 @@ const sunCityAnthemFaqs = [
   {
     question: "What is the age requirement for Sun City Anthem?",
     answer:
-      "Sun City Anthem is a 55+ active adult community. At least one resident in each home must be 55 or older, and no residents under 19 are permitted.",
+      "Sun City Anthem is a 55+ community. At least 80% of homes must have an occupant 55 or older who stays at least 150 nights a year. Guests under 19 may stay up to 60 nights a year but may not live there.",
   },
   {
     question: "What are the HOA fees at Sun City Anthem?",
     answer:
-      "Monthly HOA fees at Sun City Anthem range from $180-$230 depending on the neighborhood and home type. Fees cover access to all community amenities, common area maintenance, and some utilities.",
+      "For 2026, the main association assessment is $435 per quarter, about $145 a month, for single-family homes outside Pinnacle Village. Pinnacle Village homes pay $643.50 per quarter, and villa duplexes pay $1,178.25 to $1,328.50 per quarter. Confirm the figure for a specific home in its resale package.",
   },
   {
-    question: "What is the price range for homes in Sun City Anthem?",
+    question: "How many homes are in Sun City Anthem?",
     answer:
-      "Homes in Sun City Anthem range from approximately $350,000 to $1.2 million. The Liberty section offers more affordable options, while Heritage and Eagle's Landing feature premium homes with the best views.",
+      "Sun City Anthem has 7,144 single-story homes, built by Del Webb from 1998 to 2008.",
   },
   {
-    question: "Does Sun City Anthem have golf courses?",
+    question: "Does Sun City Anthem have a golf course?",
     answer:
-      "Yes, Sun City Anthem residents have access to two championship golf courses: Anthem Country Club (members-only) and the adjacent Revere Golf Club (public). Residents enjoy discounted rates and priority tee times.",
+      "There is no golf course inside Sun City Anthem. The public Revere Golf Club, with its Lexington and Concord courses, sits next door and is owned separately, so golf is not part of HOA dues.",
   },
 ];
 
@@ -78,12 +77,12 @@ const pageSchemas = combineSchemas(
   generateSeniorCommunitySchema({
     name: "Sun City Anthem",
     description:
-      "Premier 55+ active adult community in Henderson, Nevada. Built by Del Webb, featuring 7,100+ homes, championship golf, 64,000 sq ft clubhouse, and stunning mountain views.",
+      "55+ active adult community in Henderson, Nevada. Built by Del Webb from 1998 to 2008, with 7,144 single-story homes, a 64,000 sq ft clubhouse, and mountain views.",
     priceRange: "$350,000 - $1,200,000",
-    numberOfHomes: 7100,
+    numberOfHomes: 7144,
     yearBuilt: "1998-2008",
     amenities: communityAmenities,
-    hoaFees: "$180-$230/month",
+    hoaFees: "$435/quarter (2026 main association)",
     latitude: 35.9631,
     longitude: -115.0892,
     ageRestriction: "55+",
@@ -120,7 +119,7 @@ export default function SunCityAnthemPage() {
               Sun City Anthem
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Sun City Anthem is a 55+ community in Henderson with 7,100+ homes, mountain views, and championship golf. Dr. Jan Duffy specializes in Sun City Anthem resales and helps buyers compare floor plans and HOA amenities. Call (702) 500-1942.
+              Sun City Anthem is a 55+ community in Henderson with 7,100+ homes, mountain views, and Revere Golf Club next door. Dr. Jan Duffy specializes in Sun City Anthem resales and helps buyers compare floor plans and HOA amenities. Call (702) 500-1942.
             </p>
           </div>
 
@@ -161,14 +160,14 @@ export default function SunCityAnthemPage() {
               <p>
                 <strong>Sun City Anthem</strong> brings the legendary Sun City lifestyle to Henderson,
                 Nevada's second-largest city. Built by Del Webb from 1998-2008, this
-                7,100+ home community offers stunning mountain views, championship golf, and
+                7,100+ home community offers stunning mountain views, golf next door, and
                 resort-caliber amenities.
               </p>
               <p>
                 The community's centerpiece is the Anthem Center, a 64,000 sq ft clubhouse featuring
                 indoor and outdoor pools, fitness facilities, tennis and pickleball courts, a restaurant,
-                and numerous activity rooms. Two championship golf courses—Anthem Country Club and
-                the adjacent Revere Golf Club—provide world-class golf experiences.
+                and numerous activity rooms. The public Revere Golf Club, with its Lexington and
+                Concord courses, sits next door and is owned separately from the HOA.
               </p>
               <p>
                 Experienced local agents know Sun City Anthem intimately.
@@ -220,12 +219,12 @@ export default function SunCityAnthemPage() {
                 <div className="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Trophy className="h-6 w-6 text-green-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Championship Golf</h3>
+                <h3 className="font-bold text-slate-900 mb-2">Golf Next Door</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• Anthem Country Club (members)</li>
                   <li>• Revere Golf Club (public)</li>
-                  <li>• Affordable resident rates</li>
-                  <li>• Pro shops & instruction</li>
+                  <li>• Lexington & Concord courses</li>
+                  <li>• Owned separately from the HOA</li>
+                  <li>• Golf fees not in HOA dues</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6">
@@ -246,7 +245,7 @@ export default function SunCityAnthemPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Active Lifestyle</h3>
                 <ul className="text-slate-600 text-sm space-y-1">
-                  <li>• 80+ clubs & groups</li>
+                  <li>• 60+ chartered clubs</li>
                   <li>• Organized travel</li>
                   <li>• Social events weekly</li>
                   <li>• Continuing education</li>
@@ -291,6 +290,24 @@ export default function SunCityAnthemPage() {
             </div>
           </section>
 
+          {/* FAQ */}
+          <section className="mb-16 max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
+              Sun City Anthem FAQs
+            </h2>
+            <div className="space-y-6">
+              {sunCityAnthemFaqs.map((faq) => (
+                <div key={faq.question} className="bg-white border border-slate-200 rounded-lg p-6">
+                  <h3 className="font-bold text-slate-900 mb-2">{faq.question}</h3>
+                  <p className="text-slate-600">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+            <p className="text-center text-sm text-slate-500 mt-6">
+              Age rules, 2026 HOA assessments, and home count: Sun City Anthem Community Association.
+            </p>
+          </section>
+
           {/* Expert Quote */}
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
@@ -333,7 +350,7 @@ export default function SunCityAnthemPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 2026</div>
       </main>
       <Footer />
     </>

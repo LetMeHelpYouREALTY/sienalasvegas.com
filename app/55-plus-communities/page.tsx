@@ -152,18 +152,18 @@ const communities = [
     slug: "sun-city-anthem",
     location: "Henderson",
     ageRequirement: "55+ (at least one resident)",
-    hoaFees: "$180-$230/month",
+    hoaFees: "$435/quarter (2026)",
     priceRange: "$350,000 - $1,200,000",
     homes: "7,100+ homes",
-    amenities: ["2 golf courses", "64K sf clubhouse", "80+ clubs", "Pools"],
+    amenities: ["Revere Golf next door", "64K sf clubhouse", "60+ clubs", "Pools"],
     highlights: [
       "Henderson's premier 55+ community",
-      "2 championship golf courses",
+      "Revere Golf Club next door",
       "Stunning mountain views",
       "Henderson location with public crime data online",
     ],
     description:
-      "Henderson's premier 55+ community with stunning mountain views and championship golf.",
+      "Henderson's premier 55+ community with stunning mountain views and Revere Golf Club next door.",
     color: "green",
   },
   {
