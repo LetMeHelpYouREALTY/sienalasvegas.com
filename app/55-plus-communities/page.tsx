@@ -64,7 +64,7 @@ const faqSchema = {
       name: "Can I buy in a 55+ community if I'm under 55?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Generally no, but there are exceptions. You may purchase if you'll be 55 by close of escrow, or as an investor who will rent to 55+ tenants. Some communities allow residents 45-54 in limited circumstances. A REALTOR® can explain each community's specific rules.",
+        text: "Generally no, but there are exceptions. You may purchase if you'll be 55 by close of escrow, or as an investor who will rent to 55+ tenants. Some communities allow residents 45-54 in limited circumstances. Dr. Jan can explain each community's specific rules.",
       },
     },
     {
@@ -72,15 +72,7 @@ const faqSchema = {
       name: "What do HOA fees cover in 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "HOA fees in Las Vegas 55+ communities typically cover access to clubhouses, pools, fitness centers, golf courses, organized activities, landscaping, and exterior maintenance. Fees range from $150-$500/month depending on amenities. Some communities have separate golf memberships.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Are 55+ communities a good investment?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, Las Vegas 55+ communities have shown strong appreciation due to limited supply and growing demand from retiring Baby Boomers. Sun City Summerlin homes have appreciated 40%+ over 5 years. The lifestyle amenities also make properties easier to sell.",
+        text: "HOA fees typically cover access to clubhouses, pools, fitness centers, golf courses, organized activities, landscaping, and exterior maintenance. Fees range from $140-$350/month depending on amenities. Some communities have separate golf memberships.",
       },
     },
     {
@@ -93,10 +85,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Why do California residents move to Las Vegas 55+ communities?",
+      name: "Why do California residents choose Las Vegas 55+ communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "California retirees choose Las Vegas for no state income tax, lower property prices (often 50-60% less than California), lower cost of living, warm weather, world-class healthcare, and the ability to get more home and amenities for their money. Many can sell their California home and buy in Las Vegas with cash to spare.",
+        text: "California retirees love Las Vegas for no state income tax, lower property prices (50-60% less), lower cost of living, warm weather, world-class healthcare, and the ability to get more home and amenities for their money. Many sell their California home and buy in Las Vegas with cash to spare.",
       },
     },
   ],

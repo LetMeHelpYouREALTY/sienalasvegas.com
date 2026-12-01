@@ -352,8 +352,8 @@ export default function CentennialHillsPage() {
                 </h3>
                 <p className="text-slate-600">
                   Centennial Hills is approximately 20-25 minutes from the Strip via US-95.
-                  The community offers easy freeway access while maintaining a suburban,
-                  suburban setting away from tourist areas.
+                  The community offers easy freeway access and a suburban setting away
+                  from tourist areas.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

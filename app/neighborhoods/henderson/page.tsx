@@ -374,7 +374,7 @@ export default function HendersonPage() {
                 </h3>
                 <p className="text-slate-600">
                   Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas, serves Henderson and
-                  know every community, school district, and HOA. Her experience provides trust and resources that benefit both buyers and sellers.
+                  knows every community, school district, and HOA. Her experience provides trust and resources that benefit both buyers and sellers.
                 </p>
               </div>
             </div>

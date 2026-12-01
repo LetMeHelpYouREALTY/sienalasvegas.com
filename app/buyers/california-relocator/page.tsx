@@ -49,7 +49,7 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "What neighborhoods do California relocators prefer in Las Vegas?",
+      name: "What neighborhoods do California relocators prefer?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "California buyers typically gravitate toward Summerlin (similar to Irvine/coastal communities), Henderson (master-planned suburbs similar to San Diego's), and The Ridges (comparable to Newport Coast luxury). These areas offer the quality and amenities California buyers expect.",
@@ -60,15 +60,7 @@ const faqSchema = {
       name: "How long does it take to establish Nevada residency?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nevada residency can be established immediately upon moving. To benefit from no state income tax, you should update your driver's license, register your vehicles, and register to vote in Nevada. Most people complete this within 30 days of their move.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What does my California home equity buy in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "A typical $1.2M California home translates to $500K-$700K in Las Vegas with similar or better features. Many California sellers can buy a larger Las Vegas home AND pocket significant equity for retirement or investment.",
+        text: "Nevada residency can be established immediately upon moving. To benefit from no state income tax, update your driver's license, register your vehicles, and register to vote in Nevada. Most people complete this within 30 days.",
       },
     },
     {
@@ -76,7 +68,15 @@ const faqSchema = {
       name: "Are there direct flights from Las Vegas to California?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Las Vegas has extensive flight options to California. Southwest, United, and other carriers offer dozens of daily flights to LAX, SFO, SAN, and other California airports. Flight times are typically 1-1.5 hours.",
+        text: "Yes! Las Vegas has extensive flight options to California. Southwest, United, and other carriers offer dozens of daily flights to LAX, SFO, SAN, and other California airports. Flight times are typically 1-1.5 hours.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What about schools compared to California?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "School ratings vary by campus. Summerlin and Henderson have public, charter, and private options, and Dr. Jan can share the assigned schools and official rating sources for any address you're considering.",
       },
     },
   ],

@@ -33,35 +33,27 @@ export const metadata: Metadata = buildPageMetadata({
   ],
 });
 
+const luxuryFaqs = [
+  {
+    question: "What are the most exclusive luxury communities in Las Vegas?",
+    answer:
+      "The Ridges in Summerlin ($1.5M-$10M+) is the valley's most prestigious address. MacDonald Highlands and Ascaya in Henderson ($2M-$15M+) offer Strip views. For high-rise luxury, Waldorf Astoria, Veer Towers, and Panorama Towers dominate the Strip corridor.",
+  },
+  {
+    question: "Do luxury buyers need representation?",
+    answer:
+      "Absolutely. Luxury transactions involve complex negotiations, privacy concerns, and significant financial exposure. One wrong move can cost hundreds of thousands. Dr. Jan Duffy provides discreet, sophisticated representation for discerning buyers.",
+  },
+];
+
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What is the luxury home market like in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Las Vegas luxury ($1M+) has appreciated 161% since 2015, making it #4 nationally for luxury growth. The December 2025 luxury median is $1.45M. Cash buyers represent approximately 60% of luxury transactions.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What are the most exclusive luxury communities in Las Vegas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "The Ridges in Summerlin ($1.5M-$10M+) is the valley's most prestigious address. MacDonald Highlands and Ascaya in Henderson ($2M-$15M) offer Strip views. For high-rise luxury, Waldorf Astoria, Veer Towers, and Panorama Towers dominate the Strip corridor.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do luxury buyers need representation?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Absolutely. Luxury transactions involve complex negotiations, privacy concerns, and significant financial exposure. One wrong move can cost hundreds of thousands.<strong>Dr. Jan Duffy</strong> provides discrete, sophisticated representation for discerning buyers.",
-      },
-    },
-  ],
+  mainEntity: luxuryFaqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
 };
 
 export default function LuxuryHomesPage() {
@@ -366,6 +358,21 @@ export default function LuxuryHomesPage() {
                   <li>• Insurance specialists</li>
                 </ul>
               </div>
+            </div>
+          </section>
+
+          {/* FAQ */}
+          <section className="mb-16 max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
+              Luxury Buyer FAQs
+            </h2>
+            <div className="space-y-6">
+              {luxuryFaqs.map((faq) => (
+                <div key={faq.question} className="bg-white border border-slate-200 rounded-lg p-6">
+                  <h3 className="font-bold text-slate-900 mb-2">{faq.question}</h3>
+                  <p className="text-slate-600">{faq.answer}</p>
+                </div>
+              ))}
             </div>
           </section>
 
