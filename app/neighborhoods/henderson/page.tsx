@@ -46,10 +46,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "How safe is Henderson compared to Las Vegas?",
+      name: "Where can I check crime data for Henderson neighborhoods?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Henderson Police publish a 90-day crime map online, and the city appears in national 'Best Places to Live' lists. Dr. Jan can point you to the data for any neighborhood.",
+        text: "Henderson Police publish a 90-day crime map online. Dr. Jan can point you to the official data for any neighborhood you're considering.",
       },
     },
     {
@@ -351,12 +351,11 @@ export default function HendersonPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How safe is Henderson compared to Las Vegas?
+                  Where can I check crime data for Henderson neighborhoods?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson Police publish crime data. It has been named
-                  in national "Best Places to Live" rankings
-                  for its parks, trails, and public crime data.
+                  Henderson Police publish a 90-day crime map online. Dr. Jan can point you to the official
+                  data for any neighborhood you're considering.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -364,7 +363,7 @@ export default function HendersonPage() {
                   What are the best neighborhoods in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson's top neighborhoods include Green Valley (established, mature landscaping),
+                  Henderson's top neighborhoods include Green Valley (mature landscaping),
                   Inspirada (resort-style amenities), MacDonald Highlands (luxury), Anthem (parks and community centers),
                   and Lake Las Vegas (waterfront living). Each offers distinct lifestyle options.
                 </p>
