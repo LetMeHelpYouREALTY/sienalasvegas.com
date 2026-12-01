@@ -108,7 +108,7 @@ export const propertySearchTemplate: PromptTemplate = {
 
 ## Neighborhoods to Know
 - **Summerlin**: Master-planned, trail system, nearby public and private schools
-- **Henderson**: Nevada's second-largest city, 60+ parks, growing tech hub
+- **Henderson**: Nevada's second-largest city, 77 city parks, growing tech hub
 - **Green Valley**: Henderson's original master-planned community, mature trees, golf courses
 - **Southern Highlands**: Luxury, golf, gated communities
 - **The Ridges**: Ultra-luxury, guard-gated, stunning views

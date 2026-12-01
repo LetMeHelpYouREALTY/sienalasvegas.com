@@ -188,7 +188,7 @@ export default function SunCityAnthemPage() {
                     Why Henderson Matters
                   </h3>
                   <p className="text-slate-700 mb-4">
-                    Henderson is Nevada's second-largest city, with more than 60 parks. Henderson Police
+                    Henderson is Nevada's second-largest city, with 77 city parks. Henderson Police
                     publish crime data online, so you can review any address before you buy.
                   </p>
                   <div className="grid md:grid-cols-3 gap-4">

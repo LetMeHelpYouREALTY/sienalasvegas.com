@@ -151,7 +151,7 @@ export default function HendersonPage() {
               </p>
               <p>
                 What sets Henderson apart? Start with the amenities. Nevada's second-largest city runs
-                over 60 parks and multiple recreation centers, and Henderson Police publish crime data
+                77 parks and eight recreation centers, and Henderson Police publish crime data
                 online so you can review any area yourself. Community events fill the calendar
                 year-round. Add in the fact that Nevada has no state income tax, and you understand why
                 so many Californians are making Henderson their new home.
@@ -185,7 +185,7 @@ export default function HendersonPage() {
                     <h4 className="font-bold text-slate-900 text-lg">Parks &amp; Recreation</h4>
                   </div>
                   <p className="text-slate-600">
-                    The city operates over 60 parks, multiple recreation
+                    The city operates 77 parks, eight recreation
                     centers, and hundreds of youth programs. The Henderson Libraries system is award-winning,
                     and community events throughout the year—from the Henderson Farmers Market to the annual
                     Heritage Parade—bring neighbors together.
