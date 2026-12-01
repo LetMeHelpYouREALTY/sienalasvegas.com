@@ -5,7 +5,6 @@ import { siteConfig } from "@/lib/site-config";
 // When the site exceeds ~1000 URLs or adds multiple domains, switch to generateSitemaps() for a sitemap index.
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
-  const lastModified = new Date();
 
   const corePages: { url: string; priority: number; changeFrequency: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never" }[] = [
     { url: baseUrl, priority: 1.0, changeFrequency: "weekly" },
@@ -86,7 +85,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return allPages.map((page) => ({
     url: page.url,
-    lastModified,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));
