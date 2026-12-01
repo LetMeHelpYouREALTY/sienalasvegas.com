@@ -40,34 +40,34 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "How much down payment do I need for my first home in Las Vegas?",
+      name: "How much down payment do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Down payment requirements vary by loan type: FHA loans require 3.5% down, conventional loans can be as low as 3%, VA loans require 0% down for eligible veterans, and Nevada down payment assistance programs can provide up to $15,000 for qualified buyers.",
+        text: "Down payment requirements vary: FHA loans require 3.5%, conventional can be as low as 3%, VA loans require 0% for eligible veterans. Nevada assistance programs can provide up to $15,000 for qualified buyers.",
       },
     },
     {
       "@type": "Question",
-      name: "What is the FHA loan limit in Las Vegas for 2026?",
+      name: "What credit score do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The 2026 FHA loan limit for Las Vegas (Clark County) is $498,257 for a single-family home. This allows first-time buyers to purchase homes up to approximately $515,000 with 3.5% down.",
+        text: "FHA loans accept scores as low as 580 (3.5% down) or 500 (10% down). Conventional loans typically require 620+. Better scores mean better rates. Dr. Jan can connect you with lenders who work with all credit situations.",
       },
     },
     {
       "@type": "Question",
-      name: "What neighborhoods are best for first-time buyers in Las Vegas?",
+      name: "Do I pay for Dr. Jan's services as a buyer?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Top neighborhoods for first-time buyers include North Las Vegas ($350K-$450K), Mountains Edge ($380K-$480K), and Centennial Hills ($398K median). These areas offer new construction options, nearby public schools, and strong appreciation potential.",
+        text: "Your written buyer agreement sets Dr. Jan's fee before you tour, and fees are fully negotiable. Sellers often agree to pay some or all of it, and she walks you through every cost before you sign.",
       },
     },
     {
       "@type": "Question",
-      name: "Are there builder incentives for first-time buyers?",
+      name: "Should I buy new construction or resale?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes! Las Vegas builders currently offer significant incentives: closing cost credits up to 6%, rate buydowns as low as 4.99%, and upgrade packages worth $15K-$50K. These incentives can make new construction more affordable than resale homes.",
+        text: "Both have advantages. New construction offers modern features, warranties, and current builder incentives. Resales may have established landscaping and lower HOA dues. Dr. Jan helps you weigh options based on your specific situation.",
       },
     },
   ],
@@ -134,7 +134,7 @@ export default function FirstTimeBuyersPage() {
                   Only 3.5% down with credit scores as low as 580
                 </p>
                 <div className="text-xs text-slate-500">
-                  2026 Limit: $498,257
+                  2026 Clark County limit: $541,287
                 </div>
               </div>
               <div className="bg-white border border-slate-200 rounded-xl p-6 text-center">
@@ -287,29 +287,29 @@ export default function FirstTimeBuyersPage() {
               <h2 className="text-3xl font-bold">New Construction Incentives</h2>
             </div>
             <p className="text-center text-green-100 mb-8 max-w-2xl mx-auto">
-              Las Vegas builders are offering incredible incentives that can make new homes more
-              affordable than resale properties. These incentives are available NOW:
+              Las Vegas builders often offer incentives that can make new homes more
+              affordable than resale properties. Offers change monthly, so ask about:
             </p>
             <div className="grid md:grid-cols-3 gap-6 mb-8">
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">6%</div>
+                <div className="text-4xl font-bold mb-2">Closing</div>
                 <div className="text-green-100">Closing Cost Credits</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Thousands toward your closing costs
+                  Credits toward your closing costs
                 </p>
               </div>
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">4.99%</div>
+                <div className="text-4xl font-bold mb-2">Rate</div>
                 <div className="text-green-100">Rate Buydowns</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Below-market interest rates
+                  Compare the APR with an outside lender
                 </p>
               </div>
               <div className="bg-white/10 rounded-xl p-6 text-center">
-                <div className="text-4xl font-bold mb-2">$50K</div>
-                <div className="text-green-100">Free Upgrades</div>
+                <div className="text-4xl font-bold mb-2">Upgrades</div>
+                <div className="text-green-100">Design Center Credits</div>
                 <p className="text-sm text-green-200 mt-2">
-                  Design center credits included
+                  Credits toward finishes and options
                 </p>
               </div>
             </div>
