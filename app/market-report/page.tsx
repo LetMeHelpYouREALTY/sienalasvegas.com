@@ -2,14 +2,14 @@ import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListingsDynamic";
 import Link from "next/link";
-import { TrendingUp, TrendingDown, Home, Calendar, DollarSign, BarChart, Phone } from "lucide-react";
+import { TrendingUp, Home, Calendar, DollarSign, BarChart, Phone } from "lucide-react";
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Las Vegas Real Estate Market Report January 2026 | Dr. Jan Duffy, REALTOR®",
+  title: "Las Vegas Real Estate Market Report: October 2026 Data | Dr. Jan Duffy, REALTOR®",
   description:
-    "Get the latest Las Vegas real estate market statistics for January 2026. Median prices, days on market, inventory levels, and expert analysis from Dr. Jan Duffy.",
+    "October 2026 Las Vegas REALTORS® data: $475,000 median single-family price, 8,112 homes without offers, nearly 6 months of supply. Analysis by Dr. Jan Duffy.",
   path: "/market-report",
   keywords: [
     "Las Vegas real estate market",
@@ -24,13 +24,15 @@ export const metadata: Metadata = buildPageMetadata({
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Las Vegas Real Estate Market Report - October 2026 Data",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
   datePublished: "2026-01-23",
+  dateModified: "2026-12-01",
+  citation: "Las Vegas REALTORS® housing statistics for October 2026, released November 6, 2026",
   about: {
     "@type": "Place",
     name: "Las Vegas, Nevada",
@@ -56,7 +58,7 @@ export default function MarketReportPage() {
               Las Vegas Real Estate Market Report
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Las Vegas real estate market report: median prices, days on market, inventory, and year-over-year trends for the Las Vegas Valley. Dr. Jan Duffy provides expert analysis. Updated January 2026. Call (702) 500-1942.
+              Las Vegas real estate market report: median prices, inventory, sales pace, and year-over-year trends for the Las Vegas Valley, based on Las Vegas REALTORS® data for October 2026. Dr. Jan Duffy explains what it means for your move. Call (702) 500-1942.
             </p>
           </div>
 
@@ -66,136 +68,92 @@ export default function MarketReportPage() {
           {/* Key Stats Overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+              Las Vegas Market Snapshot | October 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$450,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">28</div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">4,850</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">2.1</div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$475,000</div>
+                <div className="text-slate-300 text-sm">Median Single-Family Price</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
+                  <TrendingUp className="h-4 w-4 mr-1" />
+                  +0.1% vs. Oct 2025
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">50.5%</div>
+                <div className="text-slate-300 text-sm">Sold Within 30 Days</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  <Calendar className="h-4 w-4 mr-1" />
+                  Single-family homes
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">8,112</div>
+                <div className="text-slate-300 text-sm">Homes Without Offers</div>
+                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
+                  +7.6% vs. Oct 2025
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">~6</div>
+                <div className="text-slate-300 text-sm">Months of Supply</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  Up from 4.5+ a year ago
                 </div>
               </div>
             </div>
+            <p className="mt-8 text-center text-slate-400 text-xs max-w-3xl mx-auto">
+              Source: Las Vegas REALTORS® (LVR) housing statistics for October 2026, released Nov. 6,
+              2026. Single-family figures unless noted. LVR&apos;s MLS data does not include most new homes
+              sold directly by builders or homes sold by owners.
+            </p>
           </section>
 
           {/* Area Breakdown */}
           <section className="mb-16 max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
+            <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
               Market Data by Area
             </h2>
+            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
+              Las Vegas REALTORS® reports valley-wide figures, not neighborhood medians. Dr. Jan pulls
+              live MLS comps—active, pending, and recently sold—for the exact area you&apos;re considering.
+            </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                {
-                  area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
-                },
-                {
-                  area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
-                  trend: "up",
-                },
-                {
-                  area: "Summerlin",
-                  median: "$625,000",
-                  change: "+6.8%",
-                  dom: 22,
-                  trend: "up",
-                },
-                {
-                  area: "North Las Vegas",
-                  median: "$385,000",
-                  change: "+3.2%",
-                  dom: 32,
-                  trend: "up",
-                },
-                {
-                  area: "Southern Highlands",
-                  median: "$750,000",
-                  change: "+7.2%",
-                  dom: 35,
-                  trend: "up",
-                },
-                {
-                  area: "Luxury ($1M+)",
-                  median: "$1,200,000",
-                  change: "+8.5%",
-                  dom: 45,
-                  trend: "up",
-                },
-              ].map((item) => (
-                <div
-                  key={item.area}
-                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow"
-                >
-                  <h3 className="font-bold text-lg text-slate-900 mb-4">{item.area}</h3>
-                  <div className="space-y-3">
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Median Price</span>
-                      <span className="font-semibold text-slate-900">{item.median}</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">YoY Change</span>
-                      <span
-                        className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
-                      >
-                        {item.change}
-                      </span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Days on Market</span>
-                      <span className="font-semibold text-slate-900">{item.dom} days</span>
-                    </div>
-                  </div>
-                </div>
-              ))}
+              {["Siena (55+)", "Summerlin", "Henderson", "North Las Vegas", "Southern Highlands", "Luxury ($1M+)"].map(
+                (area) => (
+                  <Link
+                    key={area}
+                    href="/contact"
+                    className="block bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg hover:border-blue-300 transition"
+                  >
+                    <h3 className="font-bold text-lg text-slate-900 mb-2">{area}</h3>
+                    <p className="text-slate-600 text-sm mb-4">Active, pending, and sold comps from the MLS</p>
+                    <span className="text-blue-600 font-semibold text-sm">Request {area} comps →</span>
+                  </Link>
+                ),
+              )}
             </div>
           </section>
 
           {/* Expert Analysis */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Expert Market Analysis
+              What the October Numbers Mean
             </h2>
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-6">
-                "The Las Vegas market remains strong heading into 2026. We're seeing continued
-                demand from California relocators and remote workers, but the days of 20 offers on
-                every listing are behind us. Buyers finally have some negotiating power, while
-                sellers are still achieving solid appreciation. It's a balanced market that rewards
-                proper pricing and preparation."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
+            <div className="bg-slate-50 rounded-lg p-8 space-y-4 text-slate-700">
+              <p>
+                <strong>Prices held steady.</strong> The October median of $475,000 was up 0.1% from a
+                year earlier and below the $490,000 record set in May and June 2026.
+              </p>
+              <p>
+                <strong>Supply is rising.</strong> Las Vegas REALTORS® reported nearly a six-month supply
+                at October&apos;s sales pace, up from just over four and a half months a year earlier.
+              </p>
+              <p>
+                <strong>Rates are the swing factor.</strong> Single-family sales fell 11.9% year over year,
+                and LVR attributes the slowdown to higher mortgage rates. Well-priced homes still move:
+                half of single-family homes sold within 30 days.
+              </p>
             </div>
 
             <div className="mt-8 grid md:grid-cols-2 gap-6">
@@ -205,10 +163,10 @@ export default function MarketReportPage() {
                   For Buyers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• More inventory = more choices</li>
-                  <li>• Negotiating power is returning</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
-                  <li>• New construction offering incentives</li>
+                  <li>• 8,112 single-family homes without offers, up 7.6% in a year</li>
+                  <li>• Nearly six months of supply means more room to negotiate</li>
+                  <li>• Builders often advertise incentives—compare current offers</li>
+                  <li>• A current rate quote shows what you can afford today</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -217,10 +175,10 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
-                  <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• Median price held at $475,000 (+0.1% year over year)</li>
+                  <li>• Half of single-family homes sold within 30 days</li>
+                  <li>• More competing listings make pricing to recent comps crucial</li>
+                  <li>• Presentation decides which listings buyers tour first</li>
                 </ul>
               </div>
             </div>
@@ -238,8 +196,8 @@ export default function MarketReportPage() {
                 </div>
                 <h3 className="font-bold text-lg mb-2">California Migration</h3>
                 <p className="text-slate-600 text-sm">
-                  Continued influx of California buyers seeking affordability and no state income
-                  tax. Summerlin and Henderson remain top destinations.
+                  California buyers continue to look at Las Vegas for lower prices and no state
+                  income tax.
                 </p>
               </div>
               <div className="text-center">
@@ -248,18 +206,18 @@ export default function MarketReportPage() {
                 </div>
                 <h3 className="font-bold text-lg mb-2">New Construction</h3>
                 <p className="text-slate-600 text-sm">
-                  Builders offering significant incentives including rate buydowns, closing cost
-                  credits, and upgrades. Great time for new home buyers.
+                  Many builders advertise incentives such as rate buydowns and closing-cost credits.
+                  Terms change often, so compare current offers and register your agent on the first visit.
                 </p>
               </div>
               <div className="text-center">
                 <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
                   <BarChart className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
+                <h3 className="font-bold text-lg mb-2">Mortgage Rates</h3>
                 <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY. The Ridges and
-                  Southern Highlands leading the luxury market.
+                  LVR points to higher mortgage rates for October&apos;s 11.9% drop in single-family sales.
+                  Small rate moves change buying power, so get a current quote before you shop.
                 </p>
               </div>
             </div>
@@ -274,19 +232,19 @@ export default function MarketReportPage() {
               {[
                 {
                   q: "Is now a good time to buy in Las Vegas?",
-                  a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes are still moving quickly, but you won't face the bidding wars of 2021-2022.",
+                  a: "Buyers have more choice than a year ago: 8,112 single-family homes were listed without offers at the end of October 2026 (up 7.6%), and supply is near six months. The right timing still depends on your rate, budget, and how long you plan to stay.",
                 },
                 {
                   q: "Should I wait for prices to drop?",
-                  a: "Las Vegas prices have historically been resilient. Current appreciation of 4.2% YoY, strong job growth, and continued California migration suggest prices will remain stable or continue gradual increases. Waiting typically costs more than potential savings.",
+                  a: "Prices have been flat, not falling: the October 2026 median was $475,000, up 0.1% from a year earlier and below the $490,000 record set in May and June. No one can time the market, so compare today's monthly payment with your plans and get current comps for the homes you like.",
                 },
                 {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
+                  a: "It's close to balanced. Las Vegas REALTORS® reports nearly a six-month supply at October's sales pace, up from just over four and a half months a year earlier. Well-priced homes still sell—about half of single-family homes sold within 30 days—while overpriced listings sit.",
                 },
                 {
                   q: "What's happening with interest rates?",
-                  a: "Rates have stabilized around 6.5% for conventional loans. Many buyers are using builder incentives or rate buydowns to achieve effective rates in the low 5% range. VA and FHA options remain competitive.",
+                  a: "Las Vegas REALTORS® cites higher mortgage rates as the main reason sales slowed in October 2026. Rates change daily, so get a current quote from a lender and ask builders about rate buydowns on new construction.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -320,7 +278,9 @@ export default function MarketReportPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Last Updated: December 2026 · Data: Las Vegas REALTORS®, October 2026
+        </div>
       </main>
       <Footer />
     </>

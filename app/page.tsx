@@ -196,31 +196,38 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Las Vegas Real Estate Market | January 2026
+                Las Vegas Real Estate Market | October 2026
               </h2>
               <p className="text-slate-300">
-                Current market data from Dr. Jan Duffy
+                Las Vegas REALTORS® MLS statistics, released Nov. 6, 2026
               </p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">$450K</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="text-green-400 text-sm">+4.2% YoY</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">$475K</div>
+                <div className="text-slate-300 text-sm">Median Single-Family Price</div>
+                <div className="text-slate-400 text-sm">+0.1% vs. Oct 2025</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">28</div>
-                <div className="text-slate-300 text-sm">Avg Days on Market</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">50.5%</div>
+                <div className="text-slate-300 text-sm">Sold Within 30 Days</div>
+                <div className="text-slate-400 text-sm">Single-family homes</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">4,850</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">8,112</div>
+                <div className="text-slate-300 text-sm">Homes Without Offers</div>
+                <div className="text-slate-400 text-sm">+7.6% vs. Oct 2025</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">2.1</div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">~6</div>
+                <div className="text-slate-300 text-sm">Months of Supply</div>
+                <div className="text-slate-400 text-sm">Up from 4.5+ a year ago</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6 max-w-3xl mx-auto">
+              Source: Las Vegas REALTORS® October 2026 housing statistics. MLS data does not include
+              most new homes sold directly by builders. Ask Dr. Jan for current comps on any Siena address.
+            </p>
             <div className="text-center mt-8">
               <Link
                 href="/market-report"
@@ -310,7 +317,7 @@ export default function Home() {
 
         {/* Last Updated */}
         <div className="bg-slate-100 py-4 text-center text-sm text-slate-700">
-          Last Updated: January 2026 | Siena Las Vegas Real Estate
+          Last Updated: December 2026 | Siena Las Vegas Real Estate
         </div>
       </main>
       <Footer />
