@@ -276,7 +276,7 @@ export default function MarketUpdatePage() {
                   <li className="flex items-start">
                     <ArrowRight className="h-5 w-5 text-green-600 mr-2 mt-0.5 flex-shrink-0" />
                     <span>
-                      <strong>Work with an expert.</strong> A REALTORS®
+                      <strong>Work with an expert.</strong> A REALTOR®
                       can identify properties before they hit the market and negotiate effectively.
                     </span>
                   </li>

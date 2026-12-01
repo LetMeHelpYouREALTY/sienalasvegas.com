@@ -52,7 +52,7 @@ const faqSchema = {
       name: "Why do I need an agent when buying new construction?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Builder sales reps work for the builder, not you. A REALTORS® reviews contracts (often 50+ pages), negotiates upgrades and incentives, monitors construction quality, and ensures deadlines are met. Without representation, you're negotiating against experienced professionals alone.",
+        text: "Builder sales reps work for the builder, not you. A REALTOR® reviews contracts (often 50+ pages), negotiates upgrades and incentives, monitors construction quality, and ensures deadlines are met. Without representation, you're negotiating against experienced professionals alone.",
       },
     },
     {
@@ -76,7 +76,7 @@ const faqSchema = {
       name: "Can I negotiate on new construction pricing?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Base prices are typically firm, but everything else is negotiable—upgrades, lot premiums, closing costs, and design center selections. A REALTORS® knows which builders negotiate and how to maximize your leverage, especially on standing inventory.",
+        text: "Base prices are typically firm, but everything else is negotiable—upgrades, lot premiums, closing costs, and design center selections. A REALTOR® knows which builders negotiate and how to maximize your leverage, especially on standing inventory.",
       },
     },
     {
@@ -555,7 +555,7 @@ export default function NewConstructionPage() {
                   Why do I need an agent when buying new construction?
                 </h3>
                 <p className="text-slate-600">
-                  Builder sales reps work for the builder, not you. A REALTORS® reviews contracts
+                  Builder sales reps work for the builder, not you. A REALTOR® reviews contracts
                   (often 50+ pages), negotiates upgrades and incentives, monitors construction
                   quality, and ensures deadlines are met. Without representation, you're negotiating
                   against experienced professionals alone.
@@ -595,7 +595,7 @@ export default function NewConstructionPage() {
                 </h3>
                 <p className="text-slate-600">
                   Base prices are typically firm, but everything else is negotiable—upgrades, lot
-                  premiums, closing costs, and design center selections. A REALTORS® knows which
+                  premiums, closing costs, and design center selections. A REALTOR® knows which
                   builders negotiate and how to maximize your leverage, especially on standing
                   inventory.
                 </p>
