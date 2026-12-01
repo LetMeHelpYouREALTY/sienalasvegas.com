@@ -120,10 +120,10 @@ export default function BuyersPage() {
               Buy Your Las Vegas Home with Confidence
             </h1>
             <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              A buyer's agent represents you when purchasing a Las Vegas home at no cost to you—the seller pays the commission. Dr. Jan Duffy provides full MLS access, expert negotiation, and guidance from pre-approval to closing. Free buyer representation from a REALTOR® licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1942.
+              A buyer's agent represents your interests when you purchase a Las Vegas home, and sellers often pay some or all of the fee. Dr. Jan Duffy provides full MLS access, expert negotiation, and guidance from pre-approval to closing. Buyer representation from a REALTOR® licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1942.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Free Buyer Representation</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Dedicated Buyer Representation</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Full MLS Access</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Expert Negotiation</span>
             </div>
@@ -138,8 +138,8 @@ export default function BuyersPage() {
               <div>
                 <h2 className="text-3xl font-bold mb-4">Why You Need a Buyer's Agent</h2>
                 <p className="text-slate-300 mb-6">
-                  Here's what many buyers don't know: having your own agent costs you nothing. The
-                  seller pays the commission, but the representation is yours.{" "}
+                  Here's what many buyers don't know: sellers often pay some or all of the buyer's agent
+                  fee, but the representation is yours.{" "}
                   Experienced REALTORS® protect your interests,
                   not the seller's. In a competitive market like Las Vegas, having expert 
                   representation can mean the difference between winning your dream home and losing out.
@@ -419,7 +419,7 @@ export default function BuyersPage() {
                 },
                 {
                   q: "Does Dr. Jan Duffy help with new construction purchases?",
-                  a: "Yes! Dr. Jan provides free representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. The builder pays her commission, but she works for you—reviewing contracts, negotiating upgrades, and protecting your interests during the build process.",
+                  a: "Yes. Dr. Jan represents buyers on new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. Many builders pay the buyer's agent, but she works for you—reviewing contracts, negotiating upgrades, and protecting your interests during the build process.",
                 },
                 {
                   q: "What if I'm relocating from another state?",
@@ -447,8 +447,7 @@ export default function BuyersPage() {
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Find Your Las Vegas Home?</h2>
             <p className="text-xl text-slate-300 mb-8">
               Questions about buying in Las Vegas? Call or text Dr. Jan Duffy for a free buyer
-              consultation. expert guidance from Dr. Jan Duffy—the 
-              seller pays the commission, so representation is free for you.
+              consultation and a clear, written fee agreement before you tour.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

@@ -105,7 +105,7 @@ export default function FirstTimeBuyersPage() {
               <span className="text-blue-600">Starts Here</span>
             </h1>
             <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              First-time home buyers in Las Vegas can access down payment assistance, FHA and conventional loans, and builder incentives. Dr. Jan Duffy provides free buyer representation, pre-approval guidance, and step-by-step help from search to closing. Licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1942.
+              First-time home buyers in Las Vegas can access down payment assistance, FHA and conventional loans, and builder incentives. Dr. Jan Duffy provides buyer representation, pre-approval guidance, and step-by-step help from search to closing. Licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1942.
             </p>
             <a
               href="tel:+17025001942"
@@ -463,9 +463,9 @@ export default function FirstTimeBuyersPage() {
                   Do I pay for Dr. Jan's services as a buyer?
                 </h3>
                 <p className="text-slate-600">
-                  No! Buyer's agent services are typically free to buyers—the seller pays the commission.
-                  You get full professional representation from Dr. Jan Duffy at no
-                  cost to you.
+                  Your written buyer agreement sets Dr. Jan's fee before you tour, and fees are fully
+                  negotiable. Sellers often agree to pay some or all of it, and she walks you through
+                  every cost before you sign.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

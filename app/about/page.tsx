@@ -99,7 +99,7 @@ const specializations = [
   },
   {
     title: "New Construction",
-    description: "Free buyer representation with Toll Brothers, Lennar, Century Communities, and more",
+    description: "Buyer representation with Toll Brothers, Lennar, Century Communities, and more",
   },
   {
     title: "Investment Properties",
@@ -146,7 +146,7 @@ export default function AboutPage() {
               Meet Dr. Jan Duffy, Las Vegas REALTOR®
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Dr. Jan Duffy is a REALTOR® serving Las Vegas, Henderson, and Summerlin, licensed since 2008 · 35 years in Las Vegas. With over $127 million in Dr. Duffy Group career sales, she specializes in luxury homes, 55+ communities (including Siena), new construction, investment properties, and California-to-Nevada relocations. She offers world-class marketing for sellers and free buyer representation. Office: 10525 Siena Monte Avenue, Las Vegas, NV. Call (702) 500-1942 for a free consultation.
+              Dr. Jan Duffy is a REALTOR® serving Las Vegas, Henderson, and Summerlin, licensed since 2008 · 35 years in Las Vegas. With over $127 million in Dr. Duffy Group career sales, she specializes in luxury homes, 55+ communities (including Siena), new construction, investment properties, and California-to-Nevada relocations. She offers world-class marketing for sellers and full-service buyer representation. Office: 10525 Siena Monte Avenue, Las Vegas, NV. Call (702) 500-1942 for a free consultation.
             </p>
             <div className="mt-8 p-6 bg-slate-50 rounded-xl max-w-2xl mx-auto text-left">
               <h2 className="text-lg font-bold text-slate-900 mb-3">At a glance</h2>

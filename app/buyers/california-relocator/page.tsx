@@ -135,7 +135,7 @@ export default function CaliforniaRelocatorPage() {
               <span className="text-blue-600">Welcome Home to Las Vegas</span>
             </h1>
             <p className="text-xl md:text-2xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              California relocators moving to Las Vegas benefit from no state income tax, 40–60% lower home prices, and strong sunshine. Dr. Jan Duffy specializes in California-to-Nevada moves: equity analysis, neighborhood matching, and seamless coordination. Free buyer representation. Call (702) 500-1942.
+              California relocators moving to Las Vegas benefit from no state income tax, 40–60% lower home prices, and strong sunshine. Dr. Jan Duffy specializes in California-to-Nevada moves: equity analysis, neighborhood matching, and seamless coordination. Buyer representation from first tour to closing. Call (702) 500-1942.
             </p>
             <a
               href="tel:+17025001942"

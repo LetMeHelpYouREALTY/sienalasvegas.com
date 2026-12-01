@@ -97,7 +97,7 @@ export default function ListingsPage() {
               Las Vegas Homes for Sale
             </h1>
             <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              Las Vegas homes for sale include live MLS listings for Las Vegas, Henderson, and Summerlin, updated every 15 minutes. Dr. Jan Duffy offers free buyer representation and full access to 5,000+ active listings. Search by price, neighborhood, and features below.
+              Las Vegas homes for sale include live MLS listings for Las Vegas, Henderson, and Summerlin, updated every 15 minutes. Dr. Jan Duffy offers buyer representation and full access to 5,000+ active listings. Search by price, neighborhood, and features below.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Live MLS Data</span>
@@ -265,9 +265,9 @@ export default function ListingsPage() {
                 <div className="bg-blue-600 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-3">
                   <CheckCircle className="h-6 w-6" />
                 </div>
-                <h3 className="font-bold mb-2">Free for Buyers</h3>
+                <h3 className="font-bold mb-2">Clear Fees, Up Front</h3>
                 <p className="text-slate-400 text-sm">
-                  The seller pays the commission—you get full representation at no cost
+                  Your buyer agreement sets the fee before you tour, and sellers often pay some or all of it
                 </p>
               </div>
             </div>
@@ -444,8 +444,8 @@ export default function ListingsPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy for personalized guidance, off-market listings, and expert 
-              representation from a REALTOR® licensed since 2008 · 35 years in Las Vegas. Free buyer consultations 
-              available—the seller pays the commission.
+              representation from a REALTOR® licensed since 2008 · 35 years in Las Vegas. Free buyer consultations
+              available.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

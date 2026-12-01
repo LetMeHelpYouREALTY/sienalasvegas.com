@@ -182,7 +182,7 @@ export const gbpFAQs = [
   },
   {
     question: "Does Dr. Jan Duffy help with new construction?",
-    answer: "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. The builder pays the commission, but Dr. Jan works exclusively for you—protecting your interests during the build process.",
+    answer: "Yes. Dr. Jan represents buyers on new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. Many builders pay the buyer's agent, but Dr. Jan works exclusively for you—protecting your interests during the build process.",
   },
   {
     question: "How does Dr. Jan help with probate or divorce real estate sales?",

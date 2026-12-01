@@ -56,7 +56,7 @@ const coreServices = [
     title: "Home Buying Services",
     slug: "buyers",
     description:
-      "Expert guidance through every step of the home buying process. Free buyer representation—the seller pays the commission, so you get professional advocacy at no cost to you.",
+      "Expert guidance through every step of the home buying process. Your buyer agreement sets the fee up front, and sellers often pay some or all of it.",
     highlights: ["Full MLS access", "Expert negotiation", "Contract protection", "Closing coordination"],
     stats: { label: "Buyers Helped", value: "300+" },
   },
@@ -83,8 +83,8 @@ const coreServices = [
     title: "New Construction Services",
     slug: "new-construction",
     description:
-      "Free buyer representation on any new construction purchase. The builder pays—you get contract review, upgrade negotiation, and construction monitoring at no cost.",
-    highlights: ["Free representation", "Upgrade negotiation", "Contract review", "Construction oversight"],
+      "Buyer representation on any new construction purchase. Many builders pay the buyer's agent—you get contract review, upgrade negotiation, and construction monitoring.",
+    highlights: ["Buyer representation", "Upgrade negotiation", "Contract review", "Construction oversight"],
     stats: { label: "New Builds", value: "150+" },
   },
 ];
@@ -184,7 +184,7 @@ export default function ServicesPage() {
               Las Vegas Real Estate Services
             </h1>
             <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              Las Vegas real estate services from Dr. Jan Duffy include buying (free representation), selling (world-class marketing), luxury homes, new construction, 55+ communities, investment properties, and California relocation. Licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1942.
+              Las Vegas real estate services from Dr. Jan Duffy include buying (full buyer representation), selling (world-class marketing), luxury homes, new construction, 55+ communities, investment properties, and California relocation. Licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1942.
             </p>
             <div className="flex flex-wrap justify-center gap-6 text-sm">
               <div className="flex items-center">

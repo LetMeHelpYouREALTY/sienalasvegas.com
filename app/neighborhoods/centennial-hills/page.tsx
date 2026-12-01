@@ -89,7 +89,7 @@ export default function CentennialHillsPage() {
               Centennial Hills Real Estate
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Centennial Hills is a northwest Las Vegas community with nearby public schools, Centennial Hills Park, and Centennial Center shopping. Dr. Jan Duffy lists and sells Centennial Hills homes; median price ~$495K. Free buyer representation. Call (702) 500-1942.
+              Centennial Hills is a northwest Las Vegas community with nearby public schools, Centennial Hills Park, and Centennial Center shopping. Dr. Jan Duffy lists and sells Centennial Hills homes; median price ~$495K. Buyer representation from first tour to closing. Call (702) 500-1942.
             </p>
           </div>
 

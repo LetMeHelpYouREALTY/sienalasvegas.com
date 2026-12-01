@@ -53,7 +53,7 @@ const faqSchema = {
       name: "Why choose Dr. Jan Duffy for North Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Dr. Jan Duffy provides expert guidance for first-time buyers navigating the purchase process, plus free representation on new construction purchases. Dr. Jan Duffy helps clients find value while avoiding common pitfalls in emerging neighborhoods.",
+        text: "Dr. Jan Duffy provides expert guidance for first-time buyers navigating the purchase process, plus buyer representation on new construction purchases. Dr. Jan Duffy helps clients find value while avoiding common pitfalls in emerging neighborhoods.",
       },
     },
   ],
@@ -89,7 +89,7 @@ export default function NorthLasVegasPage() {
               North Las Vegas Real Estate
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              North Las Vegas offers affordable homeownership and strong investment potential with median prices below the Las Vegas Valley average. Dr. Jan Duffy lists and sells North Las Vegas homes and condos. Free buyer representation. Call (702) 500-1942.
+              North Las Vegas offers affordable homeownership and strong investment potential with median prices below the Las Vegas Valley average. Dr. Jan Duffy lists and sells North Las Vegas homes and condos. Buyer representation from first tour to closing. Call (702) 500-1942.
             </p>
           </div>
 
@@ -147,7 +147,7 @@ export default function NorthLasVegasPage() {
                 expert service in North Las Vegas as we do in the valley's luxury markets. Dr. Jan Duffy
                 helps first-time buyers understand the purchase process, navigate financing options, and
                 avoid common pitfalls. For new construction—where builders' sales agents represent the
-                builder, not you—Dr. Jan Duffy provides free buyer representation that can save thousands in
+                builder, not you—Dr. Jan Duffy provides buyer representation that can save thousands in
                 upgrades and negotiations.
               </p>
 
@@ -364,7 +364,7 @@ export default function NorthLasVegasPage() {
                 </h3>
                 <p className="text-slate-600">
                   Dr. Jan Duffy provides expert guidance for first-time buyers navigating the purchase process,
-                  plus free representation on new construction purchases. Dr. Jan Duffy helps clients
+                  plus buyer representation on new construction purchases. Dr. Jan Duffy helps clients
                   find value while avoiding common pitfalls in emerging neighborhoods.
                 </p>
               </div>

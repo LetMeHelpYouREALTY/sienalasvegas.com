@@ -53,7 +53,7 @@ const faqSchema = {
       name: "Is new construction available in Mountains Edge?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, several builders offer new construction in Mountains Edge's expanding areas. Dr. Jan Duffy provides free buyer representation on new construction purchases, helping buyers navigate builder contracts and negotiate upgrades.",
+        text: "Yes, several builders offer new construction in Mountains Edge's expanding areas. Dr. Jan Duffy provides buyer representation on new construction purchases, helping buyers navigate builder contracts and negotiate upgrades.",
       },
     },
   ],
@@ -89,7 +89,7 @@ export default function MountainsEdgePage() {
               Mountains Edge Real Estate
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Mountains Edge is a southwest Las Vegas community with parks, trails, and homes at accessible price points. Dr. Jan Duffy lists and sells Mountains Edge properties; median price ~$475K. Free buyer representation. Call (702) 500-1942.
+              Mountains Edge is a southwest Las Vegas community with parks, trails, and homes at accessible price points. Dr. Jan Duffy lists and sells Mountains Edge properties; median price ~$475K. Buyer representation from first tour to closing. Call (702) 500-1942.
             </p>
           </div>
 
@@ -362,7 +362,7 @@ export default function MountainsEdgePage() {
                 </h3>
                 <p className="text-slate-600">
                   Yes, several builders offer new construction in Mountains Edge's expanding areas.
-                  Dr. Jan Duffy provides free buyer representation on new construction purchases, helping
+                  Dr. Jan Duffy provides buyer representation on new construction purchases, helping
                   buyers navigate builder contracts and negotiate upgrades.
                 </p>
               </div>

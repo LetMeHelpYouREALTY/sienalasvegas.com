@@ -69,7 +69,7 @@ const faqCategories = [
       },
       {
         q: "Does Dr. Jan Duffy help with new construction homes?",
-        a: "Yes! REALTORS® provide free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities—the builder pays the commission, not you. Having representation protects your interests.",
+        a: "Yes. A REALTOR® can represent you on new construction purchases from builders like Toll Brothers, Lennar, and Century Communities, and many builders pay the buyer's agent. Register your agent on your first visit—some builders only pay agents registered then. Having representation protects your interests.",
       },
     ],
   },

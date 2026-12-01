@@ -53,7 +53,7 @@ const faqSchema = {
       name: "Why use Dr. Jan Duffy for Skye Canyon new construction?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Dr. Jan Duffy provides free buyer representation on new construction purchases—the builder pays our commission. Dr. Jan Duffy can negotiate upgrades, review contracts, and ensure your interests are protected when builder sales agents work for the builder.",
+        text: "Dr. Jan Duffy provides buyer representation on new construction purchases—many builders pay the buyer's agent. Dr. Jan Duffy can negotiate upgrades, review contracts, and ensure your interests are protected when builder sales agents work for the builder.",
       },
     },
   ],
@@ -89,7 +89,7 @@ export default function SkyeCanyonPage() {
               Skye Canyon Real Estate
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Skye Canyon is northwest Las Vegas's fast-growing community with trails, parks, and new construction. Dr. Jan Duffy helps buyers and sellers in Skye Canyon; median price ~$550K. Free buyer representation and home valuation. Call (702) 500-1942.
+              Skye Canyon is northwest Las Vegas's fast-growing community with trails, parks, and new construction. Dr. Jan Duffy helps buyers and sellers in Skye Canyon; median price ~$550K. Buyer representation and a complimentary home valuation. Call (702) 500-1942.
             </p>
           </div>
 
@@ -143,7 +143,7 @@ export default function SkyeCanyonPage() {
                 community connections that transform neighborhoods into true communities.
               </p>
               <p>
-                <strong>Dr. Jan Duffy</strong> offers free buyer
+                <strong>Dr. Jan Duffy</strong> offers buyer
                 representation on all Skye Canyon new construction purchases. This is crucial because
                 when you walk into a builder's sales center, those agents work for the builder—not you.
                 Dr. Jan Duffy represents your interests, negotiates upgrades, reviews contracts for
@@ -363,8 +363,8 @@ export default function SkyeCanyonPage() {
                   Why use Dr. Jan Duffy for Skye Canyon new construction?
                 </h3>
                 <p className="text-slate-600">
-                  Dr. Jan Duffy provides free buyer representation on new construction purchases—the builder pays
-                  our commission. Dr. Jan Duffy can negotiate upgrades, review contracts, and ensure
+                  Dr. Jan Duffy provides buyer representation on new construction purchases—many builders pay
+                  the buyer's agent. Dr. Jan Duffy can negotiate upgrades, review contracts, and ensure
                   your interests are protected when builder sales agents work for the builder.
                 </p>
               </div>

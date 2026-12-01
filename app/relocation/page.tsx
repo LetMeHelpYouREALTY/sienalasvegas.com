@@ -124,7 +124,7 @@ export default function RelocationPage() {
               Relocating to Las Vegas?
             </h1>
             <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              Relocating to Las Vegas? Dr. Jan Duffy coordinates your move from anywhere—California, the Midwest, or out of state. Get neighborhood matching, home search, and closing coordination so your transition is stress-free. Free buyer representation. Call (702) 500-1942.
+              Relocating to Las Vegas? Dr. Jan Duffy coordinates your move from anywhere—California, the Midwest, or out of state. Get neighborhood matching, home search, and closing coordination so your transition is stress-free. Buyer representation from first tour to closing. Call (702) 500-1942.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> 50,000+ Agent Network</span>

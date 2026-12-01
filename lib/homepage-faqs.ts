@@ -36,7 +36,7 @@ export const homepageFaqs: HomepageFaq[] = [
   {
     question: "What are your fees?",
     answer:
-      "For buyers, our services are typically free as commissions are paid by the seller. For sellers, we offer competitive commission structures. Contact us for a personalized consultation to discuss your specific situation.",
+      "Commissions are not set by law and are fully negotiable. Buyers agree to a fee in writing before touring, and sellers often pay some or all of it. Sellers get a clear listing fee up front. Contact us for a personalized consultation to discuss your specific situation.",
   },
 ];
 

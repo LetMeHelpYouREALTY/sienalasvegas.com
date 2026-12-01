@@ -85,7 +85,7 @@ export default function SunCityAliantePage() {
               Sun City Aliante
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Sun City Aliante offers full Sun City amenities in North Las Vegas at the best value—golf, pools, fitness, and 100+ clubs with homes from the $280s. Dr. Jan Duffy lists and sells Sun City Aliante homes. Free buyer representation. Call (702) 500-1942.
+              Sun City Aliante offers full Sun City amenities in North Las Vegas at the best value—golf, pools, fitness, and 100+ clubs with homes from the $280s. Dr. Jan Duffy lists and sells Sun City Aliante homes. Buyer representation from first tour to closing. Call (702) 500-1942.
             </p>
           </div>
 

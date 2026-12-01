@@ -23,7 +23,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = buildPageMetadata({
   title: "New Construction Las Vegas Real Estate | Buyer's Guide",
   description:
-    "Free buyer representation on new construction homes in Las Vegas. Dr. Jan Duffy helps you navigate builder contracts, negotiate upgrades, and secure incentives. Call (702) 500-1942.",
+    "Your own buyer's agent for new construction homes in Las Vegas. Dr. Jan Duffy helps you navigate builder contracts, negotiate upgrades, and secure incentives. Call (702) 500-1942.",
   path: "/new-construction",
   keywords: [
     "Berkshire Hathaway HomeServices new construction Las Vegas",
@@ -42,10 +42,10 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Is buyer representation really free for new construction?",
+      name: "Who pays the buyer's agent on new construction?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, 100% free to buyers. The builder pays the buyer's agent commission (typically 2-3%) as part of their marketing budget. You pay nothing extra, and you get professional representation to protect your interests.",
+        text: "Many builders pay the buyer's agent as part of their marketing budget. Your written buyer agreement sets the fee before you tour, fees are fully negotiable, and Dr. Jan confirms each builder's policy up front so there are no surprises.",
       },
     },
     {
@@ -61,7 +61,7 @@ const faqSchema = {
       name: "Do I have to register Dr. Jan Duffy as my agent on the first visit?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, most builders require your agent to accompany you or be registered on your FIRST visit. If you visit alone and sign the guest registry, you may forfeit your right to free representation. Call (702) 500-1942 to register Dr. Jan Duffy as your buyer's agent before visiting any model home.",
+        text: "Yes, most builders require your agent to accompany you or be registered on your FIRST visit. If you visit alone and sign the guest registry, the builder may decline to pay your agent. Call (702) 500-1942 to register Dr. Jan Duffy as your buyer's agent before visiting any model home.",
       },
     },
     {
@@ -254,13 +254,13 @@ export default function NewConstructionPage() {
           {/* Hero */}
           <div className="max-w-4xl mx-auto text-center mb-16">
             <div className="inline-block bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Free Buyer Representation
+              Your Own Buyer's Agent
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
               New Construction Las Vegas Real Estate
             </h1>
             <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              New construction in Las Vegas includes builder communities in Summerlin, Henderson, and the valley. Dr. Jan Duffy provides free buyer representation, contract review, and builder-incentive guidance so you get the best deal. Call (702) 500-1942.
+              New construction in Las Vegas includes builder communities in Summerlin, Henderson, and the valley. Dr. Jan Duffy provides buyer representation, contract review, and builder-incentive guidance so you get the best deal. Call (702) 500-1942.
             </p>
             <div className="bg-amber-50 border border-amber-200 rounded-xl p-6 text-left max-w-2xl mx-auto">
               <div className="flex items-start">
@@ -272,8 +272,8 @@ export default function NewConstructionPage() {
                   <p className="text-amber-800 text-sm">
                     Most builders require agent registration on your <strong>first visit</strong>.
                     Call <a href="tel:+17025001942" className="font-bold underline">(702) 500-1942</a> to 
-                    register Dr. Jan Duffy as your buyer's agent before visiting any model home—or you 
-                    may lose your right to free professional representation.
+                    register Dr. Jan Duffy as your buyer's agent before visiting any model home—or the
+                    builder may decline to pay your agent.
                   </p>
                 </div>
               </div>
@@ -283,7 +283,7 @@ export default function NewConstructionPage() {
           {/* RealScout Widget - lead generator below hero, above the fold */}
           <RealScoutListings />
 
-          {/* Why Free Representation */}
+          {/* Why Use a REALTOR® */}
           <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center">
               Why Use a REALTOR® for New Construction?
@@ -294,10 +294,10 @@ export default function NewConstructionPage() {
                   <DollarSign className="h-6 w-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg mb-2">100% Free to You</h3>
+                  <h3 className="font-bold text-lg mb-2">Clear Fees, Up Front</h3>
                   <p className="text-blue-100">
-                    Builders pay the buyer's agent commission (2-3%) as part of their marketing
-                    budget. You get professional representation at zero cost.
+                    Many builders pay the buyer's agent as part of their marketing budget,
+                    and your written agreement spells out the fee before you tour.
                   </p>
                 </div>
               </div>
@@ -544,8 +544,8 @@ export default function NewConstructionPage() {
                 "I've seen buyers leave $30,000 on the table because they didn't know what to ask
                 for. Builders expect negotiation—their sales managers have authority to approve
                 upgrades and credits. As your REALTOR® licensed since 2008 · 35 years in Las Vegas, I know exactly which incentives are available, which upgrades add value, and
-                which builder promises are legally binding. This representation costs you nothing
-                and can save you tens of thousands."
+                which builder promises are legally binding. This representation
+                can save you tens of thousands."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -562,12 +562,12 @@ export default function NewConstructionPage() {
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2 flex items-center">
                   <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Is buyer representation really free for new construction?
+                  Who pays the buyer's agent on new construction?
                 </h3>
                 <p className="text-slate-600">
-                  Yes, 100% free to buyers. The builder pays the buyer's agent commission (typically
-                  2-3%) as part of their marketing budget. You pay nothing extra, and you get
-                  professional representation to protect your interests.
+                  Many builders pay the buyer's agent as part of their marketing budget. Your written
+                  buyer agreement sets the fee before you tour, fees are fully negotiable, and Dr. Jan
+                  confirms each builder's policy up front so there are no surprises.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -589,8 +589,8 @@ export default function NewConstructionPage() {
                 </h3>
                 <p className="text-slate-600">
                   Yes, most builders require your agent to accompany you or be registered on your
-                  FIRST visit. If you visit alone and sign the guest registry, you may forfeit your
-                  right to free representation. Call{" "}
+                  FIRST visit. If you visit alone and sign the guest registry, the builder may decline
+                  to pay your agent. Call{" "}
                   <a href="tel:+17025001942" className="text-blue-600 font-semibold hover:underline">
                     (702) 500-1942
                   </a>{" "}
@@ -669,8 +669,8 @@ export default function NewConstructionPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Call <strong>(702) 500-1942</strong> to register Dr. Jan Duffy as your buyer's agent 
-              <strong> before</strong> visiting any model home—or you may lose your right to free 
-              professional representation. Current incentive information available.
+              <strong> before</strong> visiting any model home—or the builder may decline to pay
+              your agent. Current incentive information available.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
