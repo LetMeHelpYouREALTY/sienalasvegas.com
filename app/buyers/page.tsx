@@ -338,7 +338,7 @@ export default function BuyersPage() {
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">Local Expertise</h3>
                 <p className="text-slate-600 text-sm">
-                  Dr. Jan has been licensed since 2008 · 35 years in Las Vegas with $127M+ in transactions
+                  Dr. Jan has been licensed since 2008 · 35 years in Las Vegas with $127M+ in Dr. Duffy Group career sales
                 </p>
               </div>
               <div className="text-center">

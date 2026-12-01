@@ -72,7 +72,7 @@ const sellingBenefits = [
     icon: DollarSign,
     title: "Skilled Negotiation",
     description:
-      "From offer review to closing negotiations, Dr. Jan protects your interests and maximizes your net proceeds. $127M+ in closed transactions means she knows how to handle any situation and close deals successfully.",
+      "From offer review to closing negotiations, Dr. Jan protects your interests and maximizes your net proceeds. $127M+ in Dr. Duffy Group career sales means she knows how to handle any situation and close deals successfully.",
   },
 ];
 
@@ -143,7 +143,7 @@ export default function SellersPage() {
               Sell Your Las Vegas Home for Top Dollar
             </h1>
             <p className="text-xl text-slate-600 mb-8 max-w-3xl mx-auto">
-              Selling your Las Vegas or Henderson home with Dr. Jan Duffy means world-class marketing, accurate pricing from current MLS data, and expert negotiation. Dr. Jan Duffy has been licensed since 2008 · 35 years in Las Vegas with $127M+ in closed sales. Get a free home valuation and listing plan. Call (702) 500-1942.
+              Selling your Las Vegas or Henderson home with Dr. Jan Duffy means world-class marketing, accurate pricing from current MLS data, and expert negotiation. Dr. Jan Duffy has been licensed since 2008 · 35 years in Las Vegas with $127M+ in Dr. Duffy Group career sales. Get a free home valuation and listing plan. Call (702) 500-1942.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Free Home Valuation</span>

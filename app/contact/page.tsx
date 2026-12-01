@@ -221,7 +221,7 @@ export default function ContactPage() {
                   <div className="flex items-start">
                     <Star className="h-5 w-5 text-blue-400 mr-3 mt-0.5 flex-shrink-0" />
                     <p className="text-slate-300 text-sm">
-                      <strong className="text-white">Proven Results:</strong> $127M+ in closed transactions; licensed since 2008 · 35 years in Las Vegas.
+                      <strong className="text-white">Proven Results:</strong> $127M+ in Dr. Duffy Group career sales; licensed since 2008 · 35 years in Las Vegas.
                     </p>
                   </div>
                   <div className="flex items-start">

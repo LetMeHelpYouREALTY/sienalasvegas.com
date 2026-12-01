@@ -93,7 +93,7 @@ export default function HomeValuationPage() {
               What's Your Las Vegas Home Worth?
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              A free home valuation is an estimate of your Las Vegas home's market value based on recent comparable sales and current listings. Dr. Jan Duffy provides free, no-obligation valuations using local MLS data and a career licensed since 2008 · 35 years in Las Vegas ($127M+ in closed transactions). Schedule a call or submit your details below to get your estimate.
+              A free home valuation is an estimate of your Las Vegas home's market value based on recent comparable sales and current listings. Dr. Jan Duffy provides free, no-obligation valuations using local MLS data and a career licensed since 2008 · 35 years in Las Vegas ($127M+ in Dr. Duffy Group career sales). Schedule a call or submit your details below to get your estimate.
             </p>
           </div>
 

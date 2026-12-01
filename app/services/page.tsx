@@ -193,7 +193,7 @@ export default function ServicesPage() {
               </div>
               <div className="flex items-center">
                 <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
-                <span>$127M+ in Team Career Sales</span>
+                <span>$127M+ in Dr. Duffy Group Career Sales</span>
               </div>
               <div className="flex items-center">
                 <CheckCircle className="h-5 w-5 text-green-500 mr-2" />
@@ -381,7 +381,7 @@ export default function ServicesPage() {
               </div>
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
-                <div className="text-slate-300 text-sm">Team Career Sales</div>
+                <div className="text-slate-300 text-sm">Dr. Duffy Group Career Sales</div>
               </div>
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">5.0★</div>
