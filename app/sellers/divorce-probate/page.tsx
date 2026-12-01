@@ -424,7 +424,7 @@ export default function DivorceProbatePage() {
                   <h3 className="font-bold text-slate-900 mb-2">Coordinated Listing Strategy</h3>
                   <p className="text-slate-600">
                     Once all parties agree (or court authorization is obtained), we list the property with
-                    appropriate marketing. We can use discrete marketing if privacy is a priority, or
+                    appropriate marketing. We can use discreet marketing if privacy is a priority, or
                     full exposure if speed is the goal.
                   </p>
                 </div>

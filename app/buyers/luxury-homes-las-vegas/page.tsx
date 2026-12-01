@@ -21,7 +21,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = buildPageMetadata({
   title: "Luxury Homes Las Vegas | Dr. Jan Duffy, REALTOR®",
   description:
-    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1942.",
+    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discreet, expert representation. Call (702) 500-1942.",
   path: "/buyers/luxury-homes-las-vegas",
   keywords: [
     "luxury homes Las Vegas",
@@ -336,7 +336,7 @@ export default function LuxuryHomesPage() {
                   <li className="flex items-start">
                     <Shield className="h-5 w-5 text-slate-600 mr-2 mt-1 flex-shrink-0" />
                     <span><strong>Confidential showings:</strong> Private appointments, no sign-in sheets,
-                    discrete documentation.</span>
+                    discreet documentation.</span>
                   </li>
                   <li className="flex items-start">
                     <DollarSign className="h-5 w-5 text-slate-600 mr-2 mt-1 flex-shrink-0" />

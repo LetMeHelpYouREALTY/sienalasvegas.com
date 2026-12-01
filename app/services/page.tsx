@@ -138,7 +138,7 @@ const buyerTypes = [
   {
     title: "Luxury Home Buyers",
     href: "/buyers/luxury-homes-las-vegas",
-    description: "Guard-gated estates, Strip views, custom builds, and discrete representation.",
+    description: "Guard-gated estates, Strip views, custom builds, and discreet representation.",
   },
 ];
 

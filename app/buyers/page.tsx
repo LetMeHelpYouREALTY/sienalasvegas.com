@@ -297,7 +297,7 @@ export default function BuyersPage() {
                   Luxury Home Buyers
                 </h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  $1M+ properties with discrete service. The Ridges, MacDonald Highlands, Southern 
+                  $1M+ properties with discreet service. The Ridges, MacDonald Highlands, Southern 
                   Highlands, and Las Vegas Strip views. Off-market opportunities available.
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">Learn More →</span>

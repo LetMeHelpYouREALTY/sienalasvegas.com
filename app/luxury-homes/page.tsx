@@ -139,7 +139,7 @@ export default function LuxuryHomesPage() {
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> White Glove Service</span>
               <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Global Buyer Network</span>
-              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Discrete Transactions</span>
+              <span className="flex items-center"><CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Discreet Transactions</span>
             </div>
           </div>
 
@@ -318,7 +318,7 @@ export default function LuxuryHomesPage() {
                   For Luxury Buyers
                 </h3>
                 <p className="text-slate-600 mb-4">
-                  Access to exclusive listings, off-market opportunities, and discrete showings. 
+                  Access to exclusive listings, off-market opportunities, and discreet showings. 
                   Dr. Jan provides personalized search services for discerning buyers seeking 
                   Las Vegas's finest properties.
                 </p>
