@@ -42,7 +42,7 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Is Skye Canyon good for families?",
+      name: "What amenities does Skye Canyon offer?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "Skye Canyon has parks with splash pads and play areas, community events, and the Skye Center community facility.",
@@ -292,7 +292,7 @@ export default function SkyeCanyonPage() {
                 The current Skye Canyon market shows <strong>124 active listings</strong> with homes
                 averaging just <strong>21 days on market</strong>—among the fastest in the valley.
                 The median price of <strong>$550,000</strong> reflects 5.5% year-over-year appreciation,
-                driven by continued demand from families seeking modern homes with exceptional amenities.
+                driven by continued demand for modern homes with extensive amenities.
                 New construction from builders like Toll Brothers, Lennar, and Woodside Homes ranges
                 from $450,000 to $800,000.
               </p>
@@ -300,7 +300,7 @@ export default function SkyeCanyonPage() {
                 Choosing Dr. Jan Duffy for your Skye Canyon purchase
                 means working with agents who know which builders offer the best quality, which lots
                 have the best views, and which upgrades deliver the best value. Dr. Jan Duffy has
-                helped dozens of families find their Skye Canyon homes, and that experience translates
+                helped dozens of buyers find their Skye Canyon homes, and that experience translates
                 into better outcomes for buyers navigating this competitive market.
               </p>
             </div>
@@ -350,12 +350,11 @@ export default function SkyeCanyonPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Is Skye Canyon good for families?
+                  What amenities does Skye Canyon offer?
                 </h3>
                 <p className="text-slate-600">
-                  Yes, Skye Canyon is designed for families with new schools, extensive children's
-                  amenities, community events, and parks. The community hosts
-                  events throughout the year at Skye Center.
+                  Skye Canyon has parks with splash pads and play areas, community events, and the Skye
+                  Center community facility.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

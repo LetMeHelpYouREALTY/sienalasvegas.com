@@ -439,10 +439,9 @@ export default function CaliforniaRelocatorPage() {
                   What about schools compared to California?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada public schools overall rank lower than California's, but individual schools
-                  in Summerlin and Henderson rate highly. Many California families choose areas with
-                  nearby public schools or consider private options. Dr. Jan provides school-specific
-                  guidance for every neighborhood.
+                  School ratings vary by campus. Summerlin and Henderson have public, charter, and private
+                  options, and Dr. Jan can share the assigned schools and official rating sources for any
+                  address you're considering.
                 </p>
               </div>
             </div>

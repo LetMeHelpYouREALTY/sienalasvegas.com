@@ -133,7 +133,7 @@ export default function SummerlinPage() {
               <p>
                 When homebuyers search for the best neighborhoods in Las Vegas, <strong>Summerlin</strong> consistently
                 ranks at the top. As a REALTOR® licensed since 2008 · 35 years in Las Vegas specializing in Summerlin
-                real estate, Dr. Jan Duffy has helped hundreds of families find their perfect home in this
+                real estate, Dr. Jan Duffy has helped hundreds of clients find their perfect home in this
                 award-winning master-planned community.
               </p>
               <p>
@@ -172,10 +172,10 @@ export default function SummerlinPage() {
                     <h4 className="font-bold text-slate-900 text-lg">Nearby Public Schools</h4>
                   </div>
                   <p className="text-slate-600">
-                    Summerlin is home to some of Nevada's highest-performing schools. The community includes
-                    multiple Nearby public schools, advanced STEM programs, and excellent private school options
-                    like The Meadows School and Bishop Gorman High School. Families consistently choose
-                    Summerlin for its exceptional educational opportunities.
+                    Summerlin is served by Clark County School District public schools, charter schools, and
+                    private schools such as The Meadows School and Bishop Gorman High School. Dr. Jan can
+                    share the assigned schools and official rating sources for any address you're
+                    considering.
                   </p>
                 </div>
               </div>

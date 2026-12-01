@@ -125,7 +125,7 @@ export default function CentennialHillsPage() {
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Centennial Hills: Northwest Las Vegas's Established Family Community
+                Centennial Hills: Parks, Trails, and Mountain Views in Northwest Las Vegas
               </h2>
               <p>
                 <strong>Centennial Hills</strong> represents the best of established northwest Las Vegas
@@ -157,13 +157,12 @@ export default function CentennialHillsPage() {
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Established Family Community</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Parks &amp; Community Events</h4>
                   </div>
                   <p className="text-slate-600">
-                    Centennial Hills has matured into a true community where neighbors know each other
-                    and families put down roots. The area features multiple established parks including
-                    the popular Centennial Hills Park, community events throughout the year, and the
-                    kind of neighborhood stability that creates lifelong friendships and strong property values.
+                    Centennial Hills features multiple parks, including Centennial Hills Park, plus
+                    community events throughout the year, mature landscaping, and resale history you can
+                    compare street by street.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
@@ -310,9 +309,9 @@ export default function CentennialHillsPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Centennial Hills offers something newer communities are still building: a genuine
-                sense of community. The schools have track records, the neighbors have history, and
-                the landscaping is mature. As a REALTOR® licensed since 2008 · 35 years in Las Vegas, I help families
+                "Centennial Hills offers something newer communities are still building: a mature
+                landscaping, finished parks, and years of resale history you can compare. As a REALTOR®
+                licensed since 2008 · 35 years in Las Vegas, I help buyers
                 see beyond the shiny new construction to communities that have proven their value
                 over time."
               </blockquote>
@@ -378,7 +377,7 @@ export default function CentennialHillsPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy, your Centennial Hills expert,
-              for guidance in this established family community.
+              for guidance on any Centennial Hills street or subdivision.
             </p>
             <a
               href="tel:+17025001942"

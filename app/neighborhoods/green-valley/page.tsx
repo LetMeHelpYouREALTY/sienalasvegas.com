@@ -55,7 +55,7 @@ const faqSchema = {
       name: "Is Green Valley a good investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley has shown consistent appreciation due to its prime Henderson location, established infrastructure, and ongoing demand from families seeking nearby public schools and safety. REALTORS® can provide detailed market analysis.",
+        text: "Green Valley has shown consistent appreciation due to its prime Henderson location, established infrastructure, and ongoing demand for homes near parks, golf, and shopping. REALTORS® can provide detailed market analysis.",
       },
     },
   ],
@@ -144,7 +144,7 @@ export default function GreenValleyPage() {
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Green Valley: Where Henderson Families Have Thrived for 35+ Years
+                Green Valley: Henderson's Original Master-Planned Community
               </h2>
               <p>
                 <strong>Green Valley</strong> holds a special place in Henderson's history as the city's
@@ -358,8 +358,8 @@ export default function GreenValleyPage() {
                 </h3>
                 <p className="text-slate-600">
                   Green Valley has shown consistent appreciation due to its prime Henderson location,
-                  established infrastructure, and ongoing demand from families seeking nearby public schools and
-                  safety. REALTORS® can provide detailed market analysis.
+                  established infrastructure, and ongoing demand for homes near parks, golf, and
+                  shopping. REALTORS® can provide detailed market analysis.
                 </p>
               </div>
             </div>

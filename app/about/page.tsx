@@ -111,7 +111,7 @@ const specializations = [
   },
   {
     title: "California Relocation",
-    description: "Helping CA families transition to Nevada's tax advantages and lower costs",
+    description: "Helping California buyers transition to Nevada's tax advantages and lower costs",
   },
 ];
 
@@ -178,10 +178,10 @@ export default function AboutPage() {
                   </p>
                   <p>
                     I've led the Dr. Duffy Group to $127 million in career sales and
-                    helped hundreds of families find their perfect home in Las Vegas, Henderson,
+                    helped hundreds of clients find their perfect home in Las Vegas, Henderson,
                     Summerlin, and throughout Southern Nevada. My expertise spans luxury properties,
                     new construction, investment real estate, 55+ active adult communities, and 
-                    relocations—particularly for California families seeking Nevada's tax advantages.
+                    relocations—particularly for California buyers seeking Nevada's tax advantages.
                   </p>
                   <p>
                     What sets me apart? A career licensed since 2008 · 35 years in Las Vegas and a commitment to ethical standards. When you're making the biggest

@@ -146,14 +146,14 @@ export default function HendersonPage() {
               <p>
                 <strong>Henderson</strong> has quietly become one of the most desirable cities in the American
                 Southwest. As Nevada's second-largest city with over 320,000 residents, Henderson offers the
-                perfect balance of suburban tranquility and urban convenience. <strong>Dr. Jan Duffy</strong> has been helping families find their Henderson dream homes as a REALTOR® licensed since 2008 · 35 years in Las Vegas,
+                perfect balance of suburban tranquility and urban convenience. <strong>Dr. Jan Duffy</strong> has been helping buyers find their Henderson dream homes as a REALTOR® licensed since 2008 · 35 years in Las Vegas,
                 and Dr. Jan Duffy brings unmatched expertise to every transaction.
               </p>
               <p>
-                What sets Henderson apart? Start with safety. Henderson consistently ranks as one of America's
-                largest cities, with crime data published online by Henderson Police. The city's
-                schools, parks, and community events create an environment where
-                families thrive. Add in the fact that Nevada has no state income tax, and you understand why
+                What sets Henderson apart? Start with the amenities. Nevada's second-largest city runs
+                over 60 parks and multiple recreation centers, and Henderson Police publish crime data
+                online so you can review any area yourself. Community events fill the calendar
+                year-round. Add in the fact that Nevada has no state income tax, and you understand why
                 so many Californians are making Henderson their new home.
               </p>
               <p>
@@ -174,19 +174,18 @@ export default function HendersonPage() {
                     <h4 className="font-bold text-slate-900 text-lg">Crime Data You Can Check</h4>
                   </div>
                   <p className="text-slate-600">
-                    Henderson Police publish crime data, and the city regularly appears among America's
-                    largest cities. The Henderson Police Department's community policing approach and
-                    active neighborhood watch programs give
-                    families peace of mind.
+                    Henderson Police publish crime data online, so you can review any neighborhood
+                    before you buy. Dr. Jan points you to the official sources for every address you're
+                    considering.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Family-First Community</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Parks &amp; Recreation</h4>
                   </div>
                   <p className="text-slate-600">
-                    Henderson is designed for families. The city operates over 60 parks, multiple recreation
+                    The city operates over 60 parks, multiple recreation
                     centers, and hundreds of youth programs. The Henderson Libraries system is award-winning,
                     and community events throughout the year—from the Henderson Farmers Market to the annual
                     Heritage Parade—bring neighbors together.
@@ -311,7 +310,7 @@ export default function HendersonPage() {
               <p>
                 Choosing Dr. Jan Duffy for your Henderson home search means
                 working with agents who understand the subtle differences between Henderson's many communities.
-                Dr. Jan Duffy can explain which neighborhoods have the nearby public schools for your children's ages,
+                Dr. Jan Duffy can explain which public schools are assigned to each address,
                 which HOAs are well-managed, and which areas offer the strongest investment potential. That
                 local knowledge, backed by the resources of a global referral network, makes all the
                 difference.

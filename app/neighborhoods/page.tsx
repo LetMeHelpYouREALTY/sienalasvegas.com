@@ -38,7 +38,7 @@ const neighborhoods = [
     priceChange: "+6.8%",
     description: "Premier master-planned community with parks, trails, and nearby public schools",
     highlights: ["150+ Parks", "Nearby Public Schools", "Red Rock Views", "Downtown Summerlin"],
-    bestFor: "Families, professionals, outdoor enthusiasts",
+    bestFor: "Trail users, professionals, outdoor enthusiasts",
   },
   {
     name: "Henderson",
@@ -47,7 +47,7 @@ const neighborhoods = [
     priceChange: "+5.1%",
     description: "Nevada's second-largest city known for parks, schools, and master-planned living",
     highlights: ["Public Crime Maps", "Nearby Public Schools", "Lake Las Vegas", "Green Valley"],
-    bestFor: "Families, retirees, commuters",
+    bestFor: "Commuters, park users, golfers",
   },
   {
     name: "Green Valley",
@@ -56,7 +56,7 @@ const neighborhoods = [
     priceChange: "+4.8%",
     description: "Established Henderson community with mature landscaping and excellent amenities",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
-    bestFor: "Established families, golfers, professionals",
+    bestFor: "Golfers, professionals, resale buyers",
   },
   {
     name: "The Ridges",
@@ -74,7 +74,7 @@ const neighborhoods = [
     priceChange: "+7.2%",
     description: "Master-planned luxury community with championship golf and mountain views",
     highlights: ["Golf Community", "Guard-Gated", "Mountain Views", "Luxury Amenities"],
-    bestFor: "Golfers, luxury buyers, families",
+    bestFor: "Golfers, luxury buyers, guard-gated living",
   },
   {
     name: "North Las Vegas",
@@ -101,7 +101,7 @@ const neighborhoods = [
     priceChange: "+4.8%",
     description: "Northwest Las Vegas community with mountain proximity and family amenities",
     highlights: ["Mountain Access", "Parks", "Shopping"],
-    bestFor: "Families, outdoor lovers, professionals",
+    bestFor: "Outdoor lovers, professionals, move-up buyers",
   },
   {
     name: "Inspirada",
@@ -110,7 +110,7 @@ const neighborhoods = [
     priceChange: "+5.0%",
     description: "Henderson master-planned community with resort-style living and modern homes",
     highlights: ["Resort Pools", "Walking Trails", "New Construction", "Nearby public schools"],
-    bestFor: "Families, active adults, new home buyers",
+    bestFor: "New home buyers, pool and trail users",
   },
   {
     name: "Mountains Edge",
@@ -119,7 +119,7 @@ const neighborhoods = [
     priceChange: "+4.5%",
     description: "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: ["Mountain Views", "Parks", "Growing Area", "Affordable Luxury"],
-    bestFor: "Families, commuters, value-seekers",
+    bestFor: "Commuters, value-seekers, first-time buyers",
   },
 ];
 

@@ -161,7 +161,7 @@ export default function InspiradaPage() {
                   </div>
                   <p className="text-slate-600">
                     Inspirada's pools aren't typical community pools—they're resort experiences.
-                    Water slides, splash pads for kids, lap lanes for exercise, and shaded cabanas
+                    Water slides, splash pads, lap lanes for exercise, and shaded cabanas
                     for relaxation create a vacation atmosphere steps from your front door. The
                     HOA maintains these facilities to exceptional standards year-round.
                   </p>
@@ -184,7 +184,7 @@ export default function InspiradaPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Inspirada School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Inspirada is served by excellent Henderson schools, with newer facilities built to
+                  Inspirada is served by Henderson public schools, with newer facilities built to
                   serve the growing community:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
@@ -296,7 +296,7 @@ export default function InspiradaPage() {
                 Choosing Dr. Jan Duffy for your Inspirada purchase
                 means working with agents who understand the community's various neighborhoods, which
                 builders offer the best quality, and which lots provide the best value. Dr. Jan Duffy
-                has helped dozens of families find their Inspirada homes, and that experience
+                has helped dozens of buyers find their Inspirada homes, and that experience
                 translates into better outcomes for buyers navigating this popular community.
               </p>
             </div>
@@ -306,7 +306,7 @@ export default function InspiradaPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Inspirada isn't just a place to live—it's a lifestyle. Families move here for the
+                "Inspirada isn't just a place to live—it's a lifestyle. Buyers move here for the
                 pools, the trails, and the community events that make weekends special. As a
                 REALTORS®, I help clients find the specific neighborhood
                 within Inspirada that matches how they want to live, whether that's close to the
@@ -349,9 +349,8 @@ export default function InspiradaPage() {
                   How are the schools in Inspirada?
                 </h3>
                 <p className="text-slate-600">
-                  Inspirada is served by highly-rated Henderson schools including newer facilities
-                  built specifically for the growing community. The area attracts families specifically
-                  for its educational options and parks.
+                  Inspirada is served by Henderson public schools including newer facilities built for
+                  the growing community. Check CCSD and state school data for current ratings.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
