@@ -162,7 +162,7 @@ export default function SunCityAnthemPage() {
                 <strong>Sun City Anthem</strong> brings the legendary Sun City lifestyle to Henderson,
                 Nevada's second-largest city. Built by Del Webb from 1998-2008, this
                 7,100+ home community offers stunning mountain views, championship golf, and
-                resort-caliber amenities—all within Henderson's renowned safety and quality of life.
+                resort-caliber amenities.
               </p>
               <p>
                 The community's centerpiece is the Anthem Center, a 64,000 sq ft clubhouse featuring
@@ -188,22 +188,21 @@ export default function SunCityAnthemPage() {
                     Why Henderson Matters
                   </h3>
                   <p className="text-slate-700 mb-4">
-                    Henderson Police publish crime data online. For 55+ buyers,
-                    this translates to peace of mind, stable property values, and a community that
-                    attracts similar residents who value safety and quality of life.
+                    Henderson is Nevada's second-largest city, with more than 60 parks. Henderson Police
+                    publish crime data online, so you can review any address before you buy.
                   </p>
                   <div className="grid md:grid-cols-3 gap-4">
                     <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">#2</div>
-                      <div className="text-sm text-slate-600">Crime Map Online</div>
+                      <div className="text-2xl font-bold text-green-600">7,100+</div>
+                      <div className="text-sm text-slate-600">Homes</div>
                     </div>
                     <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">A+</div>
-                      <div className="text-sm text-slate-600">Livability Score</div>
+                      <div className="text-2xl font-bold text-green-600">1998–2008</div>
+                      <div className="text-sm text-slate-600">Built by Del Webb</div>
                     </div>
                     <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">Low</div>
-                      <div className="text-sm text-slate-600">Property Crime</div>
+                      <div className="text-2xl font-bold text-green-600">55+</div>
+                      <div className="text-sm text-slate-600">Age-Qualified Community</div>
                     </div>
                   </div>
                 </div>
@@ -296,8 +295,8 @@ export default function SunCityAnthemPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Sun City Anthem combines everything Henderson is known for—safety, quality, and
-                stunning scenery—with the Del Webb lifestyle. The views from the upper sections
+                "Sun City Anthem combines Henderson's parks, golf, and
+                stunning scenery with the Del Webb lifestyle. The views from the upper sections
                 are spectacular, and the Anthem Center rivals any resort clubhouse I've seen.
                 As a REALTOR® licensed since 2008 · 35 years in Las Vegas, I help buyers find
                 the right balance of views, price, and proximity to amenities."

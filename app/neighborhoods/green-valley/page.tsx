@@ -47,7 +47,7 @@ const faqSchema = {
       name: "What makes Green Valley different from newer Henderson communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley, established in 1988, offers what newer communities can't: mature trees, established schools with proven track records, larger lots, and a genuine sense of community built over 35+ years.",
+        text: "Green Valley, established in 1988, offers what newer communities can't: mature trees, larger lots, and more than 35 years of parks, golf courses, and shopping already in place.",
       },
     },
     {
@@ -151,16 +151,15 @@ export default function GreenValleyPage() {
                 original master-planned community. Established in 1988, Green Valley pioneered the concept
                 of thoughtfully designed neighborhoods in Southern Nevada—long before master-planned
                 communities became the norm. Today, <strong>Dr. Jan Duffy</strong>
-                continues to serve Green Valley families, helping new generations discover what long-time
-                residents already know: this is one of the best places to live in Nevada.
+                continues to serve Green Valley buyers and sellers, helping newcomers discover what long-time
+                residents already know: its parks, golf courses, and mature trees are hard to match.
               </p>
               <p>
                 What makes Green Valley unique is something that can't be replicated: time. Over three
                 decades, the community has matured into a verdant oasis with towering trees, established
                 landscaping, and a genuine neighborhood feel. While newer communities offer shiny amenities,
-                Green Valley offers something more valuable—proven schools with track records of excellence,
-                neighbors who've built lifelong friendships, and the kind of community cohesion that only
-                develops over generations.
+                Green Valley offers something different—mature shade trees, larger lots, and parks, trails,
+                and golf courses that have been in place for decades.
               </p>
               <p>
                 Experienced local agents have been selling
@@ -287,8 +286,8 @@ export default function GreenValleyPage() {
               <p className="mt-8">
                 The current Green Valley market shows <strong>187 active listings</strong> with homes
                 averaging <strong>26 days on market</strong>. The median price of <strong>$520,000</strong>
-                reflects the community's desirability and the premium buyers pay for established
-                neighborhoods. Properties range from well-maintained townhomes in the $400,000s to
+                reflects the community's desirability and the premium buyers pay for mature
+                landscaping and larger lots. Properties range from well-maintained townhomes in the $400,000s to
                 custom homes exceeding $1.2 million in Green Valley's more luxury enclaves.
               </p>
               <p>
@@ -306,10 +305,10 @@ export default function GreenValleyPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Green Valley offers something newer communities can't replicate—35 years of established
-                neighborhoods, proven schools, and a real sense of community. When clients tell me they
-                want tree-lined streets and neighbors who know each other's names, I show them Green Valley.
-                It's the original, and still one of the best."
+                "Green Valley offers something newer communities can't replicate—35 years of mature
+                landscaping, parks, and golf courses already in place. When clients tell me they
+                want tree-lined streets and larger lots, I show them Green Valley.
+                It's Henderson's original master-planned community."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -348,8 +347,7 @@ export default function GreenValleyPage() {
                 </h3>
                 <p className="text-slate-600">
                   Green Valley, established in 1988, offers what newer communities can't: mature trees,
-                  established schools with proven track records, larger lots, and a genuine sense of
-                  community built over 35+ years.
+                  larger lots, and more than 35 years of parks, golf courses, and shopping already in place.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

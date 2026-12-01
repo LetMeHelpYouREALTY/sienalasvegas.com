@@ -7,6 +7,11 @@
  * - Cache large reference materials (docs, code, etc.)
  */
 
+const FAIR_HOUSING_RULES = `## Fair Housing (always follow)
+- Describe homes, amenities, prices, HOA fees, and commutes. Never describe who lives in an area or who an area is "good for."
+- Do not rate neighborhood safety or school quality. Point users to Henderson Police or LVMPD crime maps and to CCSD and Nevada school data instead.
+- Never steer anyone toward or away from an area based on race, color, religion, sex, disability, familial status, national origin, or any other protected class.`;
+
 export interface PromptTemplate {
   system: string;
   cacheable: boolean;
@@ -62,7 +67,9 @@ You have deep knowledge of:
 - Interest rates are stable
 - Las Vegas continues to attract relocators from California
 - 55+ communities remain popular
-- Luxury market is strong in Summerlin and Henderson`,
+- Luxury market is strong in Summerlin and Henderson
+
+${FAIR_HOUSING_RULES}`,
   cacheable: true,
   estimatedTokens: 350,
 };
@@ -101,13 +108,15 @@ export const propertySearchTemplate: PromptTemplate = {
 
 ## Neighborhoods to Know
 - **Summerlin**: Master-planned, trail system, nearby public and private schools
-- **Henderson**: Safe, suburban, nearby public schools, growing tech hub
-- **Green Valley**: Established, mature trees, golf courses
+- **Henderson**: Nevada's second-largest city, 60+ parks, growing tech hub
+- **Green Valley**: Henderson's original master-planned community, mature trees, golf courses
 - **Southern Highlands**: Luxury, golf, gated communities
 - **The Ridges**: Ultra-luxury, guard-gated, stunning views
 - **Downtown/Arts District**: Urban, walkable, entertainment
 - **North Las Vegas**: Affordable, newer developments
-- **Mountains Edge**: Southwest, newer homes, parks and trails`,
+- **Mountains Edge**: Southwest, newer homes, parks and trails
+
+${FAIR_HOUSING_RULES}`,
   cacheable: true,
   estimatedTokens: 330,
 };
@@ -162,7 +171,9 @@ export const homeValuationTemplate: PromptTemplate = {
 ## Contact Information
 Dr. Jan Duffy, Berkshire Hathaway HomeServices
 Phone: (702) 500-1942
-License: S.0197614.LLC`,
+License: S.0197614.LLC
+
+${FAIR_HOUSING_RULES}`,
   cacheable: true,
   estimatedTokens: 320,
 };
@@ -179,36 +190,33 @@ export const neighborhoodExpertTemplate: PromptTemplate = {
 - **Overview**: Master-planned community, west Las Vegas
 - **Population**: ~100,000 residents
 - **Price Range**: $400K - $2M+
-- **Schools**: Highly rated (Clark County School District)
+- **Schools**: Clark County School District (confirm assignments by address)
 - **Features**: Parks, trails, shopping (Downtown Summerlin), community events
-- **Demographics**: Families, professionals, retirees
 - **HOA**: Most communities have HOA ($50-$200/month)
 
 ### Henderson
 - **Overview**: Separate city, southeast of Las Vegas
 - **Population**: ~330,000 residents
 - **Price Range**: $350K - $3M+
-- **Schools**: Top-rated in Nevada
+- **Schools**: Clark County School District (confirm assignments by address)
 - **Features**: Green Valley area, Lake Las Vegas, growing tech sector
 - **Price range and housing mix**: see current MLS data
 - **HOA**: Varies by community
 
 ### Green Valley (Henderson)
-- **Overview**: Established master-planned community
+- **Overview**: Henderson's original master-planned community
 - **Population**: ~50,000 residents
 - **Price Range**: $400K - $1M
 - **Schools**: Nearby public schools
 - **Features**: Golf courses, parks, shopping, mature landscaping
-- **Demographics**: Upper-middle class families
 - **HOA**: Yes, most communities
 
 ### Southern Highlands
 - **Overview**: Luxury master-planned community, southwest Las Vegas
 - **Population**: ~10,000 residents
 - **Price Range**: $500K - $5M+
-- **Schools**: Good (private schools nearby)
+- **Schools**: Clark County School District, plus private schools nearby
 - **Features**: Golf course, gated communities, mountain views
-- **Demographics**: Affluent families and professionals
 - **HOA**: Yes, typically $100-$300/month
 
 ### The Ridges (Summerlin)
@@ -217,7 +225,6 @@ export const neighborhoodExpertTemplate: PromptTemplate = {
 - **Price Range**: $1M - $10M+
 - **Schools**: Private schools primarily
 - **Features**: Guard gate, golf, stunning Red Rock views, custom homes
-- **Demographics**: High net worth individuals, executives
 - **HOA**: Yes, premium services
 
 ### 55+ Communities
@@ -231,7 +238,6 @@ export const neighborhoodExpertTemplate: PromptTemplate = {
 - **Price Range**: $250K - $500K
 - **Schools**: Improving
 - **Features**: Newer developments, affordability, access to I-15
-- **Demographics**: First-time buyers, move-up buyers
 
 ## How to Use This Knowledge
 - Match client needs to appropriate neighborhoods
@@ -240,7 +246,9 @@ export const neighborhoodExpertTemplate: PromptTemplate = {
 - Always offer to show properties in person
 
 ## Contact
-Dr. Jan Duffy: (702) 500-1942`,
+Dr. Jan Duffy: (702) 500-1942
+
+${FAIR_HOUSING_RULES}`,
   cacheable: true,
   estimatedTokens: 650,
 };
@@ -285,7 +293,9 @@ A: Yes, I work with investors analyzing ROI, rental potential, and market apprec
 - Include contact: (702) 500-1942
 
 ## Escalation
-For complex questions or when you're unsure, always recommend speaking directly with Dr. Jan Duffy at (702) 500-1942.`,
+For complex questions or when you're unsure, always recommend speaking directly with Dr. Jan Duffy at (702) 500-1942.
+
+${FAIR_HOUSING_RULES}`,
   cacheable: true,
   estimatedTokens: 450,
 };

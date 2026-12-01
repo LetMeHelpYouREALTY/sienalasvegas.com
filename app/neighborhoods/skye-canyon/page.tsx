@@ -137,7 +137,7 @@ export default function SkyeCanyonPage() {
               <p>
                 What sets Skye Canyon apart is Skye Center—a stunning 15-acre amenity complex that
                 rivals resort facilities. The facility features multiple pools including a zero-entry
-                family pool and lap pool, a state-of-the-art fitness center, tennis and pickleball
+                pool and lap pool, a state-of-the-art fitness center, tennis and pickleball
                 courts, and flexible event spaces that host community gatherings throughout the year.
                 From summer movie nights to holiday celebrations, Skye Center creates the kind of
                 community connections that transform neighborhoods into true communities.
@@ -184,8 +184,8 @@ export default function SkyeCanyonPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Skye Canyon Schools</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Skye Canyon features newer schools purpose-built for the community, plus access to
-                  established northwest schools:
+                  Skye Canyon includes newer schools built for the community, plus nearby northwest
+                  Las Vegas schools. Confirm the assigned schools for any address with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -268,7 +268,7 @@ export default function SkyeCanyonPage() {
                   <h5 className="font-bold text-slate-900 mb-3">Skye Center Features</h5>
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Resort-style pool with cabanas</li>
-                    <li>• Zero-entry family pool and splash pad</li>
+                    <li>• Zero-entry pool and splash pad</li>
                     <li>• Lap pool for fitness swimming</li>
                     <li>• State-of-the-art fitness center</li>
                     <li>• Tennis and pickleball courts</li>

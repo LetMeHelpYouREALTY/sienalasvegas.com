@@ -248,7 +248,7 @@ export default function InspiradaPage() {
                   <ul className="text-slate-600 text-sm space-y-2">
                     <li>• Resort-style pool with cabanas</li>
                     <li>• Water slides and splash features</li>
-                    <li>• Zero-entry family pool</li>
+                    <li>• Zero-entry pool</li>
                     <li>• Lap lanes for fitness swimming</li>
                     <li>• Poolside WiFi and refreshments</li>
                     <li>• Extended summer hours</li>
