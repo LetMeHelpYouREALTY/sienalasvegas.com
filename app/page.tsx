@@ -68,32 +68,32 @@ const heroImageGallerySchema = generateImageGallerySchema({
       url: "/Image/siena-las-vegas-55-plus-golf-community-social-share.jpg",
       caption: "Siena Las Vegas 55+ golf course community — Dr. Jan Duffy, REALTOR®",
       description:
-        "Branded social-share card for Siena Las Vegas, a guard-gated 55+ golf course community, featuring a luxury desert home at sunset with mountain views, Dr. Jan Duffy's name, and (702) 500-1942 contact information.",
+        "Branded social-share card for Siena Las Vegas, a guard-gated 55+ golf course community, featuring a desert home at sunset with mountain views, Dr. Jan Duffy's name, and (702) 500-1942 contact information.",
       width: 1536,
       height: 1024,
       representativeOfPage: true,
     },
     {
       url: "/Image/summerlin-las-vegas-luxury-desert-home-sunset.jpg",
-      caption: "Luxury desert home for sale in Summerlin, Las Vegas, NV",
+      caption: "Single-story contemporary desert home at sunset",
       description:
-        "Modern luxury desert-style home with palm trees, xeriscape landscaping, and mountain views at sunset in Summerlin, Las Vegas, Nevada.",
+        "Single-story contemporary desert home with a stone entry, palm trees, xeriscape landscaping, and mountain views at sunset.",
       width: 1536,
       height: 1024,
     },
     {
       url: "/Image/henderson-nevada-southwestern-family-home.jpg",
-      caption: "Southwestern-style family home for sale in Henderson, NV",
+      caption: "Single-story stucco home with a tile roof",
       description:
-        "Spacious single-story Southwestern desert home with tile roof and mountain backdrop in Henderson, Nevada.",
+        "Single-story stucco home with a tile roof, desert landscaping, and a mountain backdrop under a clear blue sky.",
       width: 1536,
       height: 1024,
     },
     {
       url: "/Image/green-valley-henderson-luxury-estate-pool-twilight.jpg",
-      caption: "Luxury estate with pool for sale in Green Valley, Henderson, NV",
+      caption: "Two-story home with a pool and spa at twilight",
       description:
-        "Elegant two-story desert estate with backyard swimming pool, spa, and palm trees at twilight in Green Valley, Henderson, Nevada.",
+        "Two-story home with a backyard swimming pool, spa, and palm trees at twilight.",
       width: 1536,
       height: 1024,
     },

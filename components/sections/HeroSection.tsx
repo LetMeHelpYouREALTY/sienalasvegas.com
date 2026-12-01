@@ -12,15 +12,15 @@ export default function HeroSection() {
   const images = [
     {
       src: "/Image/summerlin-las-vegas-luxury-desert-home-sunset.jpg",
-      alt: "Luxury desert home for sale in Summerlin, Las Vegas NV with palm trees and mountain views at sunset — Dr. Jan Duffy, REALTOR®",
+      alt: "Single-story contemporary desert home with a stone entry, palm trees and mountain views at sunset — Dr. Jan Duffy, REALTOR®",
     },
     {
       src: "/Image/henderson-nevada-southwestern-family-home.jpg",
-      alt: "Southwestern-style family home for sale in Henderson, NV with desert landscaping under a clear blue sky — Dr. Jan Duffy, REALTOR®",
+      alt: "Single-story stucco home with a tile roof, desert landscaping and mountain views under a clear blue sky — Dr. Jan Duffy, REALTOR®",
     },
     {
       src: "/Image/green-valley-henderson-luxury-estate-pool-twilight.jpg",
-      alt: "Luxury estate with swimming pool in Green Valley, Henderson NV at twilight — Dr. Jan Duffy, REALTOR®",
+      alt: "Two-story home with a lit swimming pool, spa and palm trees at twilight — Dr. Jan Duffy, REALTOR®",
     },
   ];
 
