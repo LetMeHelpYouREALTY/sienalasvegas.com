@@ -408,22 +408,6 @@ export default function MarketInsightsPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-900 text-white rounded-xl p-8">
-              <blockquote className="text-lg italic mb-4">
-                "Understanding market forces—not just current prices—separates informed decisions
-                from reactive ones. Las Vegas is no longer just a gaming and tourism economy.
-                Tech investment, California migration, and economic diversification are reshaping
-                which neighborhoods will outperform. As a{" "}
-                REALTOR® licensed since 2008 · 35 years in Las Vegas, I help clients position
-                themselves for where the market is going, not just where it's been."
-              </blockquote>
-              <cite className="text-slate-300 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-purple-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

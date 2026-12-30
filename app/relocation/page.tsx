@@ -61,7 +61,7 @@ const popularRelocationAreas = [
   {
     name: "Henderson",
     best: "Commuters, park users",
-    highlights: "Public crime maps online, nearby public schools, community feel, diverse neighborhoods",
+    highlights: "Nearby public schools, parks, community events, diverse neighborhoods",
     from: "$450K",
   },
   {
@@ -392,7 +392,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "Which Las Vegas areas have the most parks and newer schools?",
-                  a: "Summerlin, Henderson (especially Green Valley and Inspirada), and Skye Canyon are popular for their parks, trails, and newer schools. School ratings and police crime maps are public, and Dr. Jan can match you with the right area based on your specific priorities—commute, budget, size, and lifestyle.",
+                  a: "Summerlin, Henderson (especially Green Valley and Inspirada), and Skye Canyon are popular for their parks, trails, and newer schools. School assignments are set by address (check zoning with CCSD), and Dr. Jan can match you with the right area based on your specific priorities—commute, budget, size, and lifestyle.",
                 },
                 {
                   q: "How does the cost of living compare to California?",
@@ -408,7 +408,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "Where can I check crime data for Las Vegas neighborhoods?",
-                  a: "Henderson Police and LVMPD both publish crime data online, so you can compare Summerlin, Green Valley, Inspirada, and any other neighborhood yourself. Dr. Jan can point you to those sources for any area you're considering.",
+                  a: "Crime data is public. See the police department's crime map (Henderson Police or LVMPD).",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

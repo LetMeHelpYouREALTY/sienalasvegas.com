@@ -248,7 +248,7 @@ export default function SoleraAnthemPage() {
           {/* Henderson Location */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Henderson: Crime Data You Can Check
+              Henderson Location
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
@@ -259,8 +259,7 @@ export default function SoleraAnthemPage() {
                       Guard-Gated Entry
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      Solera's entrance is guard-gated, and Henderson Police publish a
-                      90-day crime map online so you can review the area yourself.
+                      Solera's entrance is guard-gated.
                     </p>
                   </div>
                 </div>
@@ -364,23 +363,6 @@ export default function SoleraAnthemPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Solera at Anthem is perfect for buyers who find Sun City
-                overwhelming. It's intimate, genuinely guard-gated, and everyone
-                is actually 55+. The community feels like a neighborhood, not a
-                small city. As a{" "}
-                REALTOR® licensed since 2008 · 35 years in Las Vegas, I often
-                recommend Solera to buyers who prioritize community connection
-                over endless amenities."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-teal-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

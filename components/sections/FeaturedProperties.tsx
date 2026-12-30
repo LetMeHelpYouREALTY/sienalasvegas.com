@@ -71,12 +71,12 @@ const properties: Property[] = [
   },
   {
     id: 2,
-    name: "Spacious Family Home",
+    name: "3-Bedroom Home",
     location: "Henderson, NV",
     price: "$625,000",
     image: "/Image/henderson-nevada-southwestern-family-home.jpg",
     imageAlt:
-      "Spacious Southwestern-style family home for sale in Henderson, NV — 3 bed, 2 bath, 2,400 sq ft, $625,000",
+      "Spacious Southwestern-style home for sale in Henderson, NV — 3 bed, 2 bath, 2,400 sq ft, $625,000",
     bedrooms: 3,
     bathrooms: 2,
     squareFeet: 2400,

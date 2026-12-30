@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = buildPageMetadata({
   title: "Centennial Hills Real Estate | Las Vegas Homes",
   description:
-    "Find Centennial Hills homes with Dr. Jan Duffy, REALTOR®. She specializes in this established northwest community. Median price $495K. Call (702) 500-1942.",
+    "Find Centennial Hills homes with Dr. Jan Duffy, REALTOR®. She specializes in this northwest Las Vegas community. Median price $495K. Call (702) 500-1942.",
   path: "/neighborhoods/centennial-hills",
   keywords: [
     "Centennial Hills real estate",
@@ -183,13 +183,13 @@ export default function CentennialHillsPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Centennial Hills School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Centennial Hills is served by established, well-regarded schools with proven track records:
+                  Schools serving the Centennial Hills area include (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Ober Elementary (8/10)</li>
+                      <li>• Ober Elementary</li>
                       <li>• Cashman Elementary</li>
                       <li>• Scherkenbach Elementary</li>
                       <li>• Hummel Elementary</li>
@@ -199,7 +199,7 @@ export default function CentennialHillsPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Centennial High School (7/10)</li>
+                      <li>• Centennial High School</li>
                       <li>• Shadow Ridge High School</li>
                       <li>• Arbor View High School</li>
                       <li>• Becker Middle School</li>
@@ -299,27 +299,12 @@ export default function CentennialHillsPage() {
                 partnering with agents who understand the community's evolution and can identify
                 properties that represent genuine value. Dr. Jan Duffy helps buyers look beyond
                 surface features to evaluate factors that matter long-term: construction quality,
-                lot positioning, HOA health, and school quality. That expertise translates into
+                lot positioning, HOA health, and school zoning. That expertise translates into
                 better purchase decisions and stronger long-term investments.
               </p>
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Centennial Hills offers something newer communities are still building: a mature
-                landscaping, finished parks, and years of resale history you can compare. As a REALTOR®
-                licensed since 2008 · 35 years in Las Vegas, I help buyers
-                see beyond the shiny new construction to communities that have proven their value
-                over time."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

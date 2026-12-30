@@ -516,21 +516,6 @@ export default function NewConstructionPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "I've seen buyers leave $30,000 on the table because they didn't know what to ask
-                for. Builders expect negotiation—their sales managers have authority to approve
-                upgrades and credits. As your REALTOR® licensed since 2008 · 35 years in Las Vegas, I know exactly which incentives are available, which upgrades add value, and
-                which builder promises are legally binding. This representation
-                can save you tens of thousands."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

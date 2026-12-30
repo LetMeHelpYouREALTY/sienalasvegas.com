@@ -24,7 +24,7 @@ const neighborhoodSchema = {
   "@context": "https://schema.org",
   "@type": "Place",
   name: "Henderson, Nevada",
-  description: "Nevada's second-largest city known for parks, master-planned communities, and public crime data",
+  description: "Nevada's second-largest city known for parks and master-planned communities",
   geo: {
     "@type": "GeoCoordinates",
     latitude: "36.0395",
@@ -49,7 +49,7 @@ const faqSchema = {
       name: "Where can I check crime data for Henderson neighborhoods?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Henderson Police publish a 90-day crime map online. Dr. Jan can point you to the official data for any neighborhood you're considering.",
+        text: "Crime data is public. See the police department's crime map.",
       },
     },
     {
@@ -151,13 +151,12 @@ export default function HendersonPage() {
               </p>
               <p>
                 What sets Henderson apart? Start with the amenities. Nevada's second-largest city runs
-                77 parks and eight recreation centers, and Henderson Police publish crime data
-                online so you can review any area yourself. Community events fill the calendar
+                77 parks and eight recreation centers. Community events fill the calendar
                 year-round. Add in the fact that Nevada has no state income tax, and you understand why
                 so many Californians are making Henderson their new home.
               </p>
               <p>
-                The Henderson real estate market offers remarkable diversity. From the established tree-lined
+                The Henderson real estate market offers remarkable diversity. From the tree-lined
                 streets of <strong>Green Valley</strong> to the resort-style amenities of <strong>Inspirada</strong>,
                 from the luxury estates of <strong>MacDonald Highlands</strong> to the waterfront properties at
                 <strong> Lake Las Vegas</strong>—Henderson has a community for every lifestyle and budget.
@@ -168,17 +167,6 @@ export default function HendersonPage() {
               {/* Community Highlights */}
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Community Highlights</h3>
               <div className="grid md:grid-cols-2 gap-8 not-prose">
-                <div className="bg-slate-50 p-6 rounded-xl">
-                  <div className="flex items-center mb-4">
-                    <Shield className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Crime Data You Can Check</h4>
-                  </div>
-                  <p className="text-slate-600">
-                    Henderson Police publish crime data online, so you can review any neighborhood
-                    before you buy. Dr. Jan points you to the official sources for every address you're
-                    considering.
-                  </p>
-                </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
@@ -197,14 +185,13 @@ export default function HendersonPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Henderson School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Henderson offers some of Nevada's nearby public schools through Clark County School District,
-                  plus excellent charter and private options:
+                  Henderson is served by Clark County School District, plus charter and private options (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• John C. Vanderburg (9/10)</li>
+                      <li>• John C. Vanderburg</li>
                       <li>• Elise L. Wolff Elementary</li>
                       <li>• C.T. Sewell Elementary</li>
                       <li>• Pinecrest Academy (Charter)</li>
@@ -214,7 +201,7 @@ export default function HendersonPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Green Valley High School</li>
                       <li>• Foothill High School</li>
                       <li>• Bob Miller Middle School</li>
@@ -354,8 +341,7 @@ export default function HendersonPage() {
                   Where can I check crime data for Henderson neighborhoods?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson Police publish a 90-day crime map online. Dr. Jan can point you to the official
-                  data for any neighborhood you're considering.
+                  Crime data is public. See the police department's crime map.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

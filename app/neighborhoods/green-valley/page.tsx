@@ -47,7 +47,7 @@ const faqSchema = {
       name: "What makes Green Valley different from newer Henderson communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley, established in 1988, offers what newer communities can't: mature trees, larger lots, and more than 35 years of parks, golf courses, and shopping already in place.",
+        text: "Green Valley, first built in 1988, offers what newer communities can't: mature trees, larger lots, and more than 35 years of parks, golf courses, and shopping already in place.",
       },
     },
     {
@@ -55,7 +55,7 @@ const faqSchema = {
       name: "Is Green Valley a good investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley has shown consistent appreciation due to its prime Henderson location, established infrastructure, and ongoing demand for homes near parks, golf, and shopping. REALTORS® can provide detailed market analysis.",
+        text: "Green Valley has shown consistent appreciation due to its prime Henderson location, built-out infrastructure, and ongoing demand for homes near parks, golf, and shopping. REALTORS® can provide detailed market analysis.",
       },
     },
   ],
@@ -99,7 +99,7 @@ export default function GreenValleyPage() {
               Green Valley Real Estate
             </h1>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Green Valley is Henderson's original master-planned community, established in 1988. It offers mature landscaping, nearby schools, and a median home price of $520,000 (January 2026). Dr. Jan Duffy specializes in Green Valley real estate and helps buyers and sellers throughout the Las Vegas Valley. The community includes The District at Green Valley Ranch, parks, and master-planned neighborhoods. For a free home valuation or to search Green Valley listings, call (702) 500-1942.
+              Green Valley is Henderson's original master-planned community, first built in 1988. It offers mature landscaping, nearby schools, and a median home price of $520,000 (January 2026). Dr. Jan Duffy specializes in Green Valley real estate and helps buyers and sellers throughout the Las Vegas Valley. The community includes The District at Green Valley Ranch, parks, and master-planned neighborhoods. For a free home valuation or to search Green Valley listings, call (702) 500-1942.
             </p>
             <div className="mt-8 p-6 bg-slate-50 rounded-xl max-w-2xl mx-auto text-left">
               <h2 className="text-lg font-bold text-slate-900 mb-3">At a glance</h2>
@@ -148,7 +148,7 @@ export default function GreenValleyPage() {
               </h2>
               <p>
                 <strong>Green Valley</strong> holds a special place in Henderson's history as the city's
-                original master-planned community. Established in 1988, Green Valley pioneered the concept
+                original master-planned community. First built in 1988, Green Valley pioneered the concept
                 of thoughtfully designed neighborhoods in Southern Nevada—long before master-planned
                 communities became the norm. Today, <strong>Dr. Jan Duffy</strong>
                 continues to serve Green Valley buyers and sellers, helping newcomers discover what long-time
@@ -156,15 +156,15 @@ export default function GreenValleyPage() {
               </p>
               <p>
                 What makes Green Valley unique is something that can't be replicated: time. Over three
-                decades, the community has matured into a verdant oasis with towering trees, established
-                landscaping, and a genuine neighborhood feel. While newer communities offer shiny amenities,
+                decades, the community has matured into a verdant oasis with towering trees and mature
+                landscaping. While newer communities offer shiny amenities,
                 Green Valley offers something different—mature shade trees, larger lots, and parks, trails,
                 and golf courses that have been in place for decades.
               </p>
               <p>
                 Experienced local agents have been selling
                 homes in Green Valley since the beginning. Dr. Jan Duffy knows which streets offer the best
-                mountain views, which school zones are most sought-after, and which HOAs maintain their
+                mountain views, which schools are assigned to each street (check zoning with CCSD), and which HOAs maintain their
                 communities to the highest standards. This institutional knowledge, combined with the
                 resources of a global referral network, gives Green Valley buyers and sellers a distinct advantage.
               </p>
@@ -179,7 +179,7 @@ export default function GreenValleyPage() {
                   </div>
                   <p className="text-slate-600">
                     Green Valley's 35+ years of growth have created tree-lined streets and lush landscaping
-                    that newer communities simply can't match. The established vegetation provides shade,
+                    that newer communities simply can't match. The mature vegetation provides shade,
                     privacy, and a sense of permanence. Many homes feature larger lots than you'll find in
                     newer developments, with mature fruit trees and professional landscaping.
                   </p>
@@ -202,14 +202,13 @@ export default function GreenValleyPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Green Valley School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Green Valley is home to some of Henderson's most nearby public schools with 35+ years
-                  of proven excellence:
+                  Schools serving the Green Valley area include (check zoning with CCSD):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Elise L. Wolff Elementary (9/10)</li>
+                      <li>• Elise L. Wolff Elementary</li>
                       <li>• C.T. Sewell Elementary</li>
                       <li>• Gordon McCaw Elementary</li>
                       <li>• John C. Vanderburg Elementary</li>
@@ -219,8 +218,8 @@ export default function GreenValleyPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Green Valley High School (7/10)</li>
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Green Valley High School</li>
+                      <li>• Coronado High School</li>
                       <li>• Bob Miller Middle School</li>
                       <li>• Burkholder Middle School</li>
                       <li>• Greenspun Junior High</li>
@@ -301,20 +300,6 @@ export default function GreenValleyPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Green Valley offers something newer communities can't replicate—35 years of mature
-                landscaping, parks, and golf courses already in place. When clients tell me they
-                want tree-lined streets and larger lots, I show them Green Valley.
-                It's Henderson's original master-planned community."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
@@ -346,7 +331,7 @@ export default function GreenValleyPage() {
                   What makes Green Valley different from newer Henderson communities?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley, established in 1988, offers what newer communities can't: mature trees,
+                  Green Valley, first built in 1988, offers what newer communities can't: mature trees,
                   larger lots, and more than 35 years of parks, golf courses, and shopping already in place.
                 </p>
               </div>
@@ -356,7 +341,7 @@ export default function GreenValleyPage() {
                 </h3>
                 <p className="text-slate-600">
                   Green Valley has shown consistent appreciation due to its prime Henderson location,
-                  established infrastructure, and ongoing demand for homes near parks, golf, and
+                  built-out infrastructure, and ongoing demand for homes near parks, golf, and
                   shopping. REALTORS® can provide detailed market analysis.
                 </p>
               </div>

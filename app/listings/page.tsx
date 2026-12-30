@@ -71,8 +71,8 @@ const priceRanges = [
 
 const neighborhoods = [
   { name: "Summerlin", slug: "summerlin", description: "Master-planned community with Red Rock views, nearby public schools, and 150+ parks", medianPrice: "$625,000", daysOnMarket: 22 },
-  { name: "Henderson", slug: "henderson", description: "Nevada's second-largest city with master-planned communities and public crime data", medianPrice: "$485,000", daysOnMarket: 24 },
-  { name: "Green Valley", slug: "green-valley", description: "Established Henderson community with mature landscaping and golf courses", medianPrice: "$520,000", daysOnMarket: 26 },
+  { name: "Henderson", slug: "henderson", description: "Nevada's second-largest city with master-planned communities", medianPrice: "$485,000", daysOnMarket: 24 },
+  { name: "Green Valley", slug: "green-valley", description: "Henderson community with mature landscaping and golf courses", medianPrice: "$520,000", daysOnMarket: 26 },
   { name: "Southern Highlands", slug: "southern-highlands", description: "Guard-gated luxury community with championship golf and mountain views", medianPrice: "$750,000", daysOnMarket: 32 },
   { name: "North Las Vegas", slug: "north-las-vegas", description: "Affordable new construction and growing infrastructure", medianPrice: "$385,000", daysOnMarket: 18 },
   { name: "Skye Canyon", slug: "skye-canyon", description: "Newer master-planned community with modern amenities and mountain access", medianPrice: "$550,000", daysOnMarket: 20 },

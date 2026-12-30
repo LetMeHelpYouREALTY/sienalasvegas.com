@@ -2,10 +2,10 @@
 
 import { Star, Quote } from "lucide-react";
 import Image from "next/image";
-import { type Review, defaultReviews, aggregateRating } from "@/lib/reviews-data";
+import { type Review, defaultReviews } from "@/lib/reviews-data";
 
 export type { Review };
-export { defaultReviews, aggregateRating };
+export { defaultReviews };
 
 interface ReviewsSectionProps {
   /** Custom reviews to display */
@@ -27,6 +27,8 @@ export default function ReviewsSection({
   googleReviewsUrl = "https://search.google.com/local/writereview?placeid=ChIJ7XLw8ta5yIARjTZPjgHJWVQ",
   className = "",
 }: ReviewsSectionProps) {
+  if (reviews.length === 0) return null;
+
   return (
     <section className={`py-16 md:py-24 bg-slate-50 ${className}`}>
       <div className="container mx-auto px-4">
@@ -35,27 +37,6 @@ export default function ReviewsSection({
             {title}
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">{subtitle}</p>
-          {/* Aggregate Rating Display */}
-          <div className="flex items-center justify-center gap-2 mt-4">
-            <div className="flex">
-              {[...Array(5)].map((_, i) => (
-                <Star
-                  key={i}
-                  className={`h-6 w-6 ${
-                    i < Math.floor(aggregateRating.ratingValue)
-                      ? "text-yellow-400 fill-yellow-400"
-                      : "text-slate-300"
-                  }`}
-                />
-              ))}
-            </div>
-            <span className="text-lg font-semibold text-slate-900">
-              {aggregateRating.ratingValue.toFixed(1)}
-            </span>
-            <span className="text-slate-600">
-              ({aggregateRating.reviewCount} Realtor.com reviews)
-            </span>
-          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">

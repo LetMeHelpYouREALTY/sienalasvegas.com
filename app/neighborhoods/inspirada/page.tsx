@@ -200,7 +200,7 @@ export default function InspiradaPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Foothill High School</li>
                       <li>• Del Webb Middle School</li>
                       <li>• Mannion Middle School</li>
@@ -302,21 +302,6 @@ export default function InspiradaPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Inspirada isn't just a place to live—it's a lifestyle. Buyers move here for the
-                pools, the trails, and the community events that make weekends special. As a
-                REALTORS®, I help clients find the specific neighborhood
-                within Inspirada that matches how they want to live, whether that's close to the
-                main pool complex or on a quiet cul-de-sac backing to open space."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

@@ -98,7 +98,7 @@ const buyersPageSchema = combineSchemas(buyerSchema, howToBuySchema);
 const neighborhoods = [
   { name: "Summerlin", price: "$625K", description: "Master-planned community with Red Rock views" },
   { name: "Henderson", price: "$485K", description: "Master-planned communities and parks" },
-  { name: "Green Valley", price: "$520K", description: "Established with mature landscaping" },
+  { name: "Green Valley", price: "$520K", description: "Mature landscaping" },
   { name: "The Ridges", price: "$2.5M", description: "Ultra-luxury guard-gated estates" },
   { name: "North Las Vegas", price: "$385K", description: "Affordable new construction" },
   { name: "Southern Highlands", price: "$750K", description: "Golf course community" },

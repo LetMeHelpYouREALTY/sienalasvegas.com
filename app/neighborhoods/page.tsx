@@ -46,7 +46,7 @@ const neighborhoods = [
     medianPrice: "$485,000",
     priceChange: "+5.1%",
     description: "Nevada's second-largest city known for parks, schools, and master-planned living",
-    highlights: ["Public Crime Maps", "Nearby Public Schools", "Lake Las Vegas", "Green Valley"],
+    highlights: ["Parks & Trails", "Nearby Public Schools", "Lake Las Vegas", "Green Valley"],
     bestFor: "Commuters, park users, golfers",
   },
   {
@@ -54,7 +54,7 @@ const neighborhoods = [
     slug: "green-valley",
     medianPrice: "$520,000",
     priceChange: "+4.8%",
-    description: "Established Henderson community with mature landscaping and excellent amenities",
+    description: "Henderson community with mature landscaping and excellent amenities",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
     bestFor: "Golfers, professionals, resale buyers",
   },
@@ -182,21 +182,6 @@ export default function NeighborhoodsPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Every Las Vegas neighborhood has its own personality. Whether you want the
-                parks of Summerlin, the established charm of Green Valley, or the
-                luxury of The Ridges, I'll help you find the community that matches your lifestyle.
-                That's the Dr. Jan Duffy difference—personalized guidance backed
-                by local expertise."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* Neighborhood Services */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">

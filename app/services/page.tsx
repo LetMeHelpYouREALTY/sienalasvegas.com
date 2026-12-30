@@ -370,7 +370,7 @@ export default function ServicesPage() {
             <p className="text-lg text-slate-300 text-center max-w-3xl mx-auto mb-8">
               When you work with Dr. Jan Duffy, you're working with a REALTOR® licensed since 2008 · 35 years in Las Vegas who puts your interests first.
             </p>
-            <div className="grid md:grid-cols-4 gap-6 text-center mb-8">
+            <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">50,000+</div>
                 <div className="text-slate-300 text-sm">Agents Worldwide</div>
@@ -382,10 +382,6 @@ export default function ServicesPage() {
               <div>
                 <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
                 <div className="text-slate-300 text-sm">Dr. Duffy Group Career Sales</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">5.0★</div>
-                <div className="text-slate-300 text-sm">Realtor.com (50 reviews)</div>
               </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
